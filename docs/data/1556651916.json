@@ -5,10 +5,10 @@
     "sign": "资讯连连看，消灭信息差。商务合作请+wx：MQZ998888",
     "level": 6,
     "archive_count": 633,
-    "like_num": 9328078,
+    "like_num": 9328606,
     "following": 43,
     "official_title": "",
-    "updated": "2026-11-28T10:18:45.987Z"
+    "updated": "2026-11-29T00:33:27.505Z"
   },
   "records": [
     {
@@ -1378,9 +1378,23 @@
     {
       "time": "2026-11-28T18:53:37.096Z",
       "fans": 737259
+    },
+    {
+      "time": "2026-11-29T00:33:27.505Z",
+      "fans": 737260
     }
   ],
   "videos": [
+    {
+      "aid": 117693864806049,
+      "bvid": "BV1HA1TzWE21",
+      "ctime": 1795867734,
+      "pubdate": 1795867733,
+      "duration": 958,
+      "pic": "http://i1.hdslb.com/bfs/archive/c4e3da5b1a9dbcecbdbb83e4f25aedbf61bba988.jpg",
+      "title": "【参考信息第679期】上学太耽误学习；反邪教大员站国学班",
+      "recorded_at": "2026-11-29T00:33:27.505Z"
+    },
     {
       "aid": 117682624006411,
       "bvid": "BV1Dy17zNEyp",
