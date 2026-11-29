@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/4438aab07b6f3c360d4c46e9f345ec987e93a1b7.jpg",
     "sign": "11万粉视频11.11更新，商务:675519014（同VX,备注）",
     "level": 6,
-    "archive_count": 242,
-    "like_num": 1449166,
+    "archive_count": 243,
+    "like_num": 1451335,
     "following": 711,
     "official_title": "优质游戏鉴赏家",
-    "updated": "2026-11-28T18:53:37.096Z"
+    "updated": "2026-11-29T17:45:02.857Z"
   },
   "records": [
     {
@@ -1386,9 +1386,23 @@
     {
       "time": "2026-11-29T08:41:38.501Z",
       "fans": 150534
+    },
+    {
+      "time": "2026-11-29T17:45:02.857Z",
+      "fans": 150518
     }
   ],
   "videos": [
+    {
+      "aid": 117699518660878,
+      "bvid": "BV1Zn11zsEky",
+      "ctime": 1795953145,
+      "pubdate": 1795953144,
+      "duration": 966,
+      "pic": "http://i0.hdslb.com/bfs/archive/2345d5e419467ac1824404cccec3734bd252ced2.jpg",
+      "title": "【IKGN】Nice！依旧是游戏界最强选  ——GTA6",
+      "recorded_at": "2026-11-29T17:45:02.857Z"
+    },
     {
       "aid": 117646787872049,
       "bvid": "BV11MsB6mE2Z",
