@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/726060100f7b80f3ab17889aa9fb8f380a53b9da.jpg",
     "sign": "人工智能博士，喜欢钻研和分享知识，日常思索和科普\n小号@漫谈人文，商务请联系manshishangwu，并说明来意",
     "level": 6,
-    "archive_count": 158,
-    "like_num": 6505027,
+    "archive_count": 159,
+    "like_num": 6533408,
     "following": 316,
     "official_title": "bilibili 知名科普UP主",
-    "updated": "2026-11-28T01:56:24.862Z"
+    "updated": "2026-11-29T08:41:38.501Z"
   },
   "records": [
     {
@@ -1382,9 +1382,23 @@
     {
       "time": "2026-11-29T00:33:27.505Z",
       "fans": 1577579
+    },
+    {
+      "time": "2026-11-29T08:41:38.501Z",
+      "fans": 1579352
     }
   ],
   "videos": [
+    {
+      "aid": 117697203410305,
+      "bvid": "BV1pB15zkET9",
+      "ctime": 1795917171,
+      "pubdate": 1795917170,
+      "duration": 5438,
+      "pic": "http://i1.hdslb.com/bfs/archive/8be1f669c81af6114dfd4f6d205ce5fdb3627e58.jpg",
+      "title": "【漫士】所以，到底啥是黎曼猜想？怎么解决的？",
+      "recorded_at": "2026-11-29T08:41:38.501Z"
+    },
     {
       "aid": 117608502336939,
       "bvid": "BV11FWq63Eyg",
