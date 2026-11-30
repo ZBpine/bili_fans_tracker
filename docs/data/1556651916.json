@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/01fc599bc87d7dc20ac09bb941dfd100a63bc28b.jpg",
     "sign": "资讯连连看，消灭信息差。商务合作请+wx：MQZ998888",
     "level": 6,
-    "archive_count": 633,
-    "like_num": 9333144,
+    "archive_count": 634,
+    "like_num": 9337957,
     "following": 43,
     "official_title": "",
-    "updated": "2026-11-30T08:08:51.570Z"
+    "updated": "2026-11-30T21:23:06.165Z"
   },
   "records": [
     {
@@ -1398,9 +1398,23 @@
     {
       "time": "2026-11-30T08:08:51.570Z",
       "fans": 737417
+    },
+    {
+      "time": "2026-11-30T21:23:06.165Z",
+      "fans": 737432
     }
   ],
   "videos": [
+    {
+      "aid": 117705290025442,
+      "bvid": "BV1b81XzaEZ7",
+      "ctime": 1796040702,
+      "pubdate": 1796040702,
+      "duration": 1012,
+      "pic": "http://i0.hdslb.com/bfs/archive/8a98bcee724193106bb9164b156e2948c6e39b85.jpg",
+      "title": "【参考信息第680期】开机广告“如”取消；中县干部今何在",
+      "recorded_at": "2026-11-30T21:23:06.165Z"
+    },
     {
       "aid": 117693864806049,
       "bvid": "BV1HA1TzWE21",

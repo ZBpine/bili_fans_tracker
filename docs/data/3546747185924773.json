@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/f342076eefb43485c355cb6fa98837e5e8d61ee7.jpg",
     "sign": "AI有意思",
     "level": 6,
-    "archive_count": 84,
-    "like_num": 219934,
+    "archive_count": 85,
+    "like_num": 221176,
     "following": 23,
     "official_title": "",
-    "updated": "2026-11-30T08:08:51.570Z"
+    "updated": "2026-11-30T21:23:06.165Z"
   },
   "records": [
     {
@@ -1350,9 +1350,23 @@
     {
       "time": "2026-11-30T08:08:51.570Z",
       "fans": 49506
+    },
+    {
+      "time": "2026-11-30T21:23:06.165Z",
+      "fans": 49562
     }
   ],
   "videos": [
+    {
+      "aid": 117705608797652,
+      "bvid": "BV1vJ1XzuE9T",
+      "ctime": 1796045289,
+      "pubdate": 1796045289,
+      "duration": 535,
+      "pic": "http://i2.hdslb.com/bfs/archive/0a9b8ca260b50e5f42accb0e0ba4b80f700a86bd.jpg",
+      "title": "Claude屎山内战，一山不容二虎｜半决赛02",
+      "recorded_at": "2026-11-30T21:23:06.165Z"
+    },
     {
       "aid": 117687992720640,
       "bvid": "BV19R1xz8ESX",

@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/645f6e958a0b6bf8d34a1ae396302cf112dd1a3c.jpg",
     "sign": "分配公平 文化包容 社会平等 舆论开放，这就是社会主义",
     "level": 6,
-    "archive_count": 397,
-    "like_num": 23431203,
+    "archive_count": 398,
+    "like_num": 23436213,
     "following": 660,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-11-30T08:08:51.570Z"
+    "updated": "2026-11-30T21:23:06.165Z"
   },
   "records": [
     {
@@ -1302,9 +1302,23 @@
     {
       "time": "2026-11-30T08:08:51.570Z",
       "fans": 2128352
+    },
+    {
+      "time": "2026-11-30T21:23:06.165Z",
+      "fans": 2128607
     }
   ],
   "videos": [
+    {
+      "aid": 117699887896610,
+      "bvid": "BV1gj1yzgEpB",
+      "ctime": 1795961026,
+      "pubdate": 1796040900,
+      "duration": 1459,
+      "pic": "http://i1.hdslb.com/bfs/archive/804e988fc86dc9b54896b475176f563d6fd14f7f.jpg",
+      "title": "【改革开放史】1980：青年大造反，法律闹离婚",
+      "recorded_at": "2026-11-30T21:23:06.165Z"
+    },
     {
       "aid": 117693512425379,
       "bvid": "BV12v1TzhE91",
