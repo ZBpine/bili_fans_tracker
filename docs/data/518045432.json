@@ -1402,9 +1402,23 @@
     {
       "time": "2026-11-30T21:23:06.165Z",
       "fans": 150556
+    },
+    {
+      "time": "2026-12-01T10:49:42.327Z",
+      "fans": 150550
     }
   ],
   "videos": [
+    {
+      "aid": 117704686044689,
+      "bvid": "BV1As19zREaj",
+      "ctime": 1796031472,
+      "pubdate": 1796032057,
+      "duration": 289,
+      "pic": "http://i1.hdslb.com/bfs/archive/a9b5e16f29ec909ad196463809fb7ea46bd357f4.jpg",
+      "title": "AI短剧爆火！游戏里也开始塞短剧了？？——世界虚幻管理联盟 预告解析【爱瞻PV】",
+      "recorded_at": "2026-12-01T10:49:42.327Z"
+    },
     {
       "aid": 117699518660878,
       "bvid": "BV1Zn11zsEky",
