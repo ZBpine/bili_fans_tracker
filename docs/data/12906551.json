@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/25ca3b7639e6e5ecdb9078d5921efe462223a2a5.jpg",
     "sign": "正经社科频道！每周随机不定期直播~商务合作v：YEJUNXshi（辛苦备注来意，平台入驻勿扰）",
     "level": 6,
-    "archive_count": 55,
-    "like_num": 1684662,
+    "archive_count": 56,
+    "like_num": 1691514,
     "following": 833,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-11-30T21:23:06.165Z"
+    "updated": "2026-12-02T08:55:50.189Z"
   },
   "records": [
     {
@@ -4634,9 +4634,23 @@
     {
       "time": "2026-12-01T10:49:42.327Z",
       "fans": 280169
+    },
+    {
+      "time": "2026-12-02T08:55:50.189Z",
+      "fans": 280372
     }
   ],
   "videos": [
+    {
+      "aid": 117713728969168,
+      "bvid": "BV1vo1zziEmU",
+      "ctime": 1796169440,
+      "pubdate": 1796182200,
+      "duration": 886,
+      "pic": "http://i1.hdslb.com/bfs/archive/645601d5f427a96ae37993906d879137c25a5a08.jpg",
+      "title": "童站视频：为什么现在骂人喜欢说“童”？“童”是个坏事吗？【梗外之音22】",
+      "recorded_at": "2026-12-02T08:55:50.189Z"
+    },
     {
       "aid": 117532669253298,
       "bvid": "BV1NWxz6nEjN",

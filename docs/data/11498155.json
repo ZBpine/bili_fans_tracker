@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/c899aa91fad96d1b3a49dd0a7e09da0c6ce23f30.jpg",
     "sign": "就随便扯扯吧 商务v：ansenyao3\nYaoLan",
     "level": 6,
-    "archive_count": 329,
-    "like_num": 16785821,
+    "archive_count": 330,
+    "like_num": 16788166,
     "following": 63,
     "official_title": "科普UP主 安森垚",
-    "updated": "2026-11-30T21:23:06.165Z"
+    "updated": "2026-12-02T08:55:50.189Z"
   },
   "records": [
     {
@@ -1414,9 +1414,23 @@
     {
       "time": "2026-12-01T10:49:42.327Z",
       "fans": 1857674
+    },
+    {
+      "time": "2026-12-02T08:55:50.189Z",
+      "fans": 1857649
     }
   ],
   "videos": [
+    {
+      "aid": 117715608149900,
+      "bvid": "BV1bB1CzKEGU",
+      "ctime": 1796197933,
+      "pubdate": 1796197933,
+      "duration": 892,
+      "pic": "http://i0.hdslb.com/bfs/archive/b02bd0258804f6b2c333d1171bfffae34090ba5b.jpg",
+      "title": "州是怎么越来越小的？",
+      "recorded_at": "2026-12-02T08:55:50.189Z"
+    },
     {
       "aid": 117589946669664,
       "bvid": "BV1ByWM6mELc",

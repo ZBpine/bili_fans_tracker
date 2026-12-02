@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/1c56737dfc0deffffc31c78e0cefb0c3ecf7e000.jpg",
     "sign": "热河省蛮子，刘亦菲粉丝。商务合作微信：MQZ998888",
     "level": 6,
-    "archive_count": 1059,
-    "like_num": 43382372,
+    "archive_count": 1060,
+    "like_num": 43399006,
     "following": 179,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-01T10:49:42.327Z"
+    "updated": "2026-12-02T08:55:50.189Z"
   },
   "records": [
     {
@@ -5042,9 +5042,23 @@
     {
       "time": "2026-12-01T10:49:42.327Z",
       "fans": 2196400
+    },
+    {
+      "time": "2026-12-02T08:55:50.189Z",
+      "fans": 2196459
     }
   ],
   "videos": [
+    {
+      "aid": 117710994349340,
+      "bvid": "BV1iW1ez9EX8",
+      "ctime": 1796127647,
+      "pubdate": 1796128035,
+      "duration": 1375,
+      "pic": "http://i2.hdslb.com/bfs/archive/5cb79df5176cb29f2ff94de1e2d5f92cdbab36f2.jpg",
+      "title": "【睡前消息1138】美帝国撤退  1岁婴儿硬扛埃博拉",
+      "recorded_at": "2026-12-02T08:55:50.189Z"
+    },
     {
       "aid": 117699585841514,
       "bvid": "BV1eS1yz2Eut",
