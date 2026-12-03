@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/8cfab8f2f7b04768d878d7ffa7ba51c562248e02.jpg",
     "sign": "大家的赛博研究生同学！分享科研进展，偶尔吃科研圈的瓜。商务号：gengtx2022",
     "level": 6,
-    "archive_count": 209,
-    "like_num": 22489341,
+    "archive_count": 210,
+    "like_num": 22497104,
     "following": 58,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-02T08:55:50.189Z"
+    "updated": "2026-12-03T11:27:38.318Z"
   },
   "records": [
     {
@@ -1418,9 +1418,23 @@
     {
       "time": "2026-12-02T08:55:50.189Z",
       "fans": 2352145
+    },
+    {
+      "time": "2026-12-03T11:27:38.318Z",
+      "fans": 2352392
     }
   ],
   "videos": [
+    {
+      "aid": 117721933023741,
+      "bvid": "BV1DKkyzNEfj",
+      "ctime": 1796294677,
+      "pubdate": 1796294677,
+      "duration": 134,
+      "pic": "http://i2.hdslb.com/bfs/archive/052e713ede0e1a4d883f7a72f969d28ba0e06df1.jpg",
+      "title": "关于颜宁的论文数据问题，身份越特殊，越要说清楚！",
+      "recorded_at": "2026-12-03T11:27:38.318Z"
+    },
     {
       "aid": 117686885417358,
       "bvid": "BV1kV1szzE9u",

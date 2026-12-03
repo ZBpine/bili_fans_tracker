@@ -4,11 +4,11 @@
     "face": "http://i1.hdslb.com/bfs/face/d0f7a7ee34a4a45c8390eb3a07e4d7f2d70bae91.jpg",
     "sign": "爱折腾、超硬核的科技数码频道！商务合作请联系：bd@geekerwan.com",
     "level": 6,
-    "archive_count": 651,
-    "like_num": 37131891,
+    "archive_count": 652,
+    "like_num": 37150873,
     "following": 244,
     "official_title": "2025百大UP主、2024年度商业影响力奖UP主、知名UP主",
-    "updated": "2026-12-02T08:55:50.189Z"
+    "updated": "2026-12-03T11:27:38.318Z"
   },
   "records": [
     {
@@ -1418,9 +1418,23 @@
     {
       "time": "2026-12-02T08:55:50.189Z",
       "fans": 5703860
+    },
+    {
+      "time": "2026-12-03T11:27:38.318Z",
+      "fans": 5704756
     }
   ],
   "videos": [
+    {
+      "aid": 117717151514909,
+      "bvid": "BV1KJkvzvEfP",
+      "ctime": 1796221556,
+      "pubdate": 1796221702,
+      "duration": 592,
+      "pic": "http://i0.hdslb.com/bfs/archive/8bf4dc6f4dd308d658601be0809aa3838fcc3d99.jpg",
+      "title": "PICO Space Pro上手体验：VR头显的终极答案？",
+      "recorded_at": "2026-12-03T11:27:38.318Z"
+    },
     {
       "aid": 117675023927333,
       "bvid": "BV1c5yzzGEL9",

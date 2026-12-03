@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/474e1e522b07e1ec0c10468e96e9bcacfb8609f4.jpg",
     "sign": "AI有意思",
     "level": 6,
-    "archive_count": 85,
-    "like_num": 222019,
+    "archive_count": 86,
+    "like_num": 223146,
     "following": 23,
     "official_title": "",
-    "updated": "2026-12-02T08:55:50.189Z"
+    "updated": "2026-12-03T11:27:38.318Z"
   },
   "records": [
     {
@@ -1362,9 +1362,23 @@
     {
       "time": "2026-12-02T08:55:50.189Z",
       "fans": 49657
+    },
+    {
+      "time": "2026-12-03T11:27:38.318Z",
+      "fans": 49770
     }
   ],
   "videos": [
+    {
+      "aid": 117721815650653,
+      "bvid": "BV1hskrzxECv",
+      "ctime": 1796292500,
+      "pubdate": 1796292500,
+      "duration": 521,
+      "pic": "http://i2.hdslb.com/bfs/archive/0bf41b0cfe8af28f55c202689533ef63dc9ec874.jpg",
+      "title": "Step5挑战祖传代码，省词元不烧心",
+      "recorded_at": "2026-12-03T11:27:38.318Z"
+    },
     {
       "aid": 117705608797652,
       "bvid": "BV1vJ1XzuE9T",

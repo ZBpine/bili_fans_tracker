@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/cc5032160bebc5ab639182dc3c61b40c5affa857.jpg",
     "sign": "商务请加v：wanshito99\n文案在公公呺",
     "level": 6,
-    "archive_count": 60,
-    "like_num": 1861352,
+    "archive_count": 61,
+    "like_num": 1864342,
     "following": 1098,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-01T10:49:42.327Z"
+    "updated": "2026-12-03T11:27:38.318Z"
   },
   "records": [
     {
@@ -1790,9 +1790,23 @@
     {
       "time": "2026-12-02T08:55:50.189Z",
       "fans": 367340
+    },
+    {
+      "time": "2026-12-03T11:27:38.318Z",
+      "fans": 367369
     }
   ],
   "videos": [
+    {
+      "aid": 117721379506721,
+      "bvid": "BV11ekrzJE3P",
+      "ctime": 1796286766,
+      "pubdate": 1796292000,
+      "duration": 1808,
+      "pic": "http://i2.hdslb.com/bfs/archive/06d7c7bcbbf1f81da9f5c0e17e6a6427c13c24ce.jpg",
+      "title": "社会为什么不能给你双休？",
+      "recorded_at": "2026-12-03T11:27:38.318Z"
+    },
     {
       "aid": 117523727122446,
       "bvid": "BV186sf67ELi",
