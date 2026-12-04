@@ -570,9 +570,23 @@
     {
       "time": "2026-12-03T11:27:38.318Z",
       "fans": 1797393
+    },
+    {
+      "time": "2026-12-04T07:51:08.624Z",
+      "fans": 1797494
     }
   ],
   "videos": [
+    {
+      "aid": 117725724673356,
+      "bvid": "BV1xjkHzFEzW",
+      "ctime": 1796352218,
+      "pubdate": 1796359450,
+      "duration": 500,
+      "pic": "http://i0.hdslb.com/bfs/archive/d3ffea58b139ed3ae3584c6a5d2ba7d16a8e4fe2.jpg",
+      "title": "【徐静雨】漂亮的淬火配色，吉米巴特勒5代开箱评测！",
+      "recorded_at": "2026-12-04T07:51:08.624Z"
+    },
     {
       "aid": 117720104307627,
       "bvid": "BV1aBk6zoEKS",
