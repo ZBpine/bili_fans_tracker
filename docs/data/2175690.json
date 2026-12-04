@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/5779df7e2182bba5160fd813e4cba02b8e13e9d4.jpg",
     "sign": "「以电影的方式探索AIGC世界～」合作 vx : ciaociao23333（非本人）",
     "level": 6,
-    "archive_count": 237,
-    "like_num": 19082542,
+    "archive_count": 239,
+    "like_num": 19112798,
     "following": 1502,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-03T11:27:38.318Z"
+    "updated": "2026-12-04T16:56:32.631Z"
   },
   "records": [
     {
@@ -1322,9 +1322,33 @@
     {
       "time": "2026-12-04T07:51:08.624Z",
       "fans": 1197229
+    },
+    {
+      "time": "2026-12-04T16:56:32.631Z",
+      "fans": 1198101
     }
   ],
   "videos": [
+    {
+      "aid": 117727469572572,
+      "bvid": "BV1KykszBEoc",
+      "ctime": 1796379598,
+      "pubdate": 1796379992,
+      "duration": 456,
+      "pic": "http://i1.hdslb.com/bfs/archive/ae9b544ab3504fe35e0c167c74297dbf828b5523.jpg",
+      "title": "第八集 | 🐧德穆兰：“根本就没有这种性转！”🐧",
+      "recorded_at": "2026-12-04T16:56:32.631Z"
+    },
+    {
+      "aid": 117725875675071,
+      "bvid": "BV11qknzdEHw",
+      "ctime": 1796354664,
+      "pubdate": 1796354664,
+      "duration": 131,
+      "pic": "http://i0.hdslb.com/bfs/archive/b26b1d95e4fc2c8eb2239e7afac15f3882a3904a.jpg",
+      "title": "🐧根本就没有这样女团🐧",
+      "recorded_at": "2026-12-04T16:56:32.631Z"
+    },
     {
       "aid": 117666249576956,
       "bvid": "BV15iyXzvE4y",

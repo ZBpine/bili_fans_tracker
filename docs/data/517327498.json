@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/4e5d0a51273fe3f8fabc700b6a71bb8a38c9e21e.jpg",
     "sign": "工作邮箱：xfluoxiang@hotmail.com",
     "level": 6,
-    "archive_count": 511,
-    "like_num": 101259077,
+    "archive_count": 512,
+    "like_num": 101283603,
     "following": 19,
     "official_title": "2025百大UP主、中国政法大学教授、2020年度最高人气UP主",
-    "updated": "2026-12-03T11:27:38.318Z"
+    "updated": "2026-12-04T16:56:32.631Z"
   },
   "records": [
     {
@@ -1322,9 +1322,23 @@
     {
       "time": "2026-12-04T07:51:08.624Z",
       "fans": 32178221
+    },
+    {
+      "time": "2026-12-04T16:56:32.631Z",
+      "fans": 32178628
     }
   ],
   "videos": [
+    {
+      "aid": 117725825471947,
+      "bvid": "BV1uVkHzAEVQ",
+      "ctime": 1796353996,
+      "pubdate": 1796353996,
+      "duration": 348,
+      "pic": "http://i1.hdslb.com/bfs/archive/5dcbb0cacd3f0b957b1295f6ccc245dfa5f19398.jpg",
+      "title": "【罗翔】AI的话到底能不能听？“请”佛像回家怎么变成了盗窃？",
+      "recorded_at": "2026-12-04T16:56:32.631Z"
+    },
     {
       "aid": 117683026665044,
       "bvid": "BV1Hk1jzmExD",

@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/1c56737dfc0deffffc31c78e0cefb0c3ecf7e000.jpg",
     "sign": "热河省蛮子，刘亦菲粉丝。商务合作微信：MQZ998888",
     "level": 6,
-    "archive_count": 1061,
-    "like_num": 43409425,
+    "archive_count": 1062,
+    "like_num": 43420602,
     "following": 179,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-03T11:27:38.318Z"
+    "updated": "2026-12-04T16:56:32.631Z"
   },
   "records": [
     {
@@ -5054,9 +5054,23 @@
     {
       "time": "2026-12-04T07:51:08.624Z",
       "fans": 2196418
+    },
+    {
+      "time": "2026-12-04T16:56:32.631Z",
+      "fans": 2196395
     }
   ],
   "videos": [
+    {
+      "aid": 117727821831761,
+      "bvid": "BV1cGksz8EyY",
+      "ctime": 1796386043,
+      "pubdate": 1796390168,
+      "duration": 1025,
+      "pic": "http://i1.hdslb.com/bfs/archive/793e9b2ac859e6a1390991026d74987a5043077c.jpg",
+      "title": "【睡前消息1139】国民党选举惨败 怪不了别人",
+      "recorded_at": "2026-12-04T16:56:32.631Z"
+    },
     {
       "aid": 117717453509033,
       "bvid": "BV1EZkezSEVs",

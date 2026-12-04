@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/4438aab07b6f3c360d4c46e9f345ec987e93a1b7.jpg",
     "sign": "11万粉视频11.11更新，商务:675519014（同VX,备注）",
     "level": 6,
-    "archive_count": 244,
-    "like_num": 1458743,
+    "archive_count": 245,
+    "like_num": 1459815,
     "following": 711,
     "official_title": "优质游戏鉴赏家",
-    "updated": "2026-12-03T11:27:38.318Z"
+    "updated": "2026-12-04T16:56:32.631Z"
   },
   "records": [
     {
@@ -1418,9 +1418,23 @@
     {
       "time": "2026-12-04T07:51:08.624Z",
       "fans": 150520
+    },
+    {
+      "time": "2026-12-04T16:56:32.631Z",
+      "fans": 150517
     }
   ],
   "videos": [
+    {
+      "aid": 117727754847721,
+      "bvid": "BV1BEkszxETY",
+      "ctime": 1796383550,
+      "pubdate": 1796383550,
+      "duration": 517,
+      "pic": "http://i2.hdslb.com/bfs/archive/8f3fa3fbab56845c578b9fada15945473f858709.jpg",
+      "title": "【IKGN】塞尔达:你还认不认我这个师傅？——磕磕绊绊圆舞曲",
+      "recorded_at": "2026-12-04T16:56:32.631Z"
+    },
     {
       "aid": 117704686044689,
       "bvid": "BV1As19zREaj",
