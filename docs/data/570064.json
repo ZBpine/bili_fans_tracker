@@ -1338,9 +1338,23 @@
     {
       "time": "2026-12-05T17:09:12.650Z",
       "fans": 2130301
+    },
+    {
+      "time": "2026-12-05T23:14:07.226Z",
+      "fans": 2130365
     }
   ],
   "videos": [
+    {
+      "aid": 117727654057374,
+      "bvid": "BV1zZkszZEki",
+      "ctime": 1796385394,
+      "pubdate": 1796463600,
+      "duration": 529,
+      "pic": "http://i0.hdslb.com/bfs/archive/1c2d69b3aecf5da9f180c453ae693fc9b9e09970.jpg",
+      "title": "人口红利，盯上了“低龄老人”",
+      "recorded_at": "2026-12-05T23:14:07.226Z"
+    },
     {
       "aid": 117699887896610,
       "bvid": "BV1gj1yzgEpB",
