@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/fa1f9b2694463ce0be1c522b0124ae9588250c5e.jpg",
     "sign": "新人up 求关注qwq",
     "level": 6,
-    "archive_count": 24,
-    "like_num": 338266,
-    "following": 15,
+    "archive_count": 25,
+    "like_num": 343301,
+    "following": 16,
     "official_title": "",
-    "updated": "2026-12-04T16:56:32.631Z"
+    "updated": "2026-12-05T17:09:12.650Z"
   },
   "records": [
     {
@@ -258,9 +258,23 @@
     {
       "time": "2026-12-05T07:37:52.393Z",
       "fans": 83529
+    },
+    {
+      "time": "2026-12-05T17:09:12.650Z",
+      "fans": 84082
     }
   ],
   "videos": [
+    {
+      "aid": 117732787882835,
+      "bvid": "BV1YskezGEHK",
+      "ctime": 1796459879,
+      "pubdate": 1796459879,
+      "duration": 331,
+      "pic": "http://i1.hdslb.com/bfs/archive/d2b4dcbd5070ff6207545583cfca5447c083afa3.jpg",
+      "title": "人类 vs Al，你们知道吗？人类算法排位赛，一周回顾，超燃混剪！ 回旋镖篇",
+      "recorded_at": "2026-12-05T17:09:12.650Z"
+    },
     {
       "aid": 117694233838416,
       "bvid": "BV1X41uzyEgi",

@@ -1430,9 +1430,23 @@
     {
       "time": "2026-12-05T07:37:52.393Z",
       "fans": 737616
+    },
+    {
+      "time": "2026-12-05T17:09:12.650Z",
+      "fans": 737626
     }
   ],
   "videos": [
+    {
+      "aid": 117733593253349,
+      "bvid": "BV1b3kYzAE4w",
+      "ctime": 1796472557,
+      "pubdate": 1796472556,
+      "duration": 926,
+      "pic": "http://i2.hdslb.com/bfs/archive/b87dab37bcd0850cefbc690b96500b12418147a2.jpg",
+      "title": "【参考信息第682期】零元面馆关停；极高发展水平",
+      "recorded_at": "2026-12-05T17:09:12.650Z"
+    },
     {
       "aid": 117722302120886,
       "bvid": "BV1fDkCzLEo3",

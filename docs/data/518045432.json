@@ -1430,9 +1430,23 @@
     {
       "time": "2026-12-05T07:37:52.393Z",
       "fans": 150547
+    },
+    {
+      "time": "2026-12-05T17:09:12.650Z",
+      "fans": 150579
     }
   ],
   "videos": [
+    {
+      "aid": 117732703996612,
+      "bvid": "BV1bakezqEzi",
+      "ctime": 1796458832,
+      "pubdate": 1796458832,
+      "duration": 325,
+      "pic": "http://i2.hdslb.com/bfs/archive/703ed456f76b168487f1b5157f1059f6e84c3e89.jpg",
+      "title": "【爱瞻】为什么说《漫威钢铁侠》游戏其实很适合....EA开发？",
+      "recorded_at": "2026-12-05T17:09:12.650Z"
+    },
     {
       "aid": 117727754847721,
       "bvid": "BV1BEkszxETY",
