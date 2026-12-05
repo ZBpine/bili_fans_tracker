@@ -582,9 +582,23 @@
     {
       "time": "2026-12-04T23:52:48.740Z",
       "fans": 1797528
+    },
+    {
+      "time": "2026-12-05T07:37:52.393Z",
+      "fans": 1797554
     }
   ],
   "videos": [
+    {
+      "aid": 117731512943412,
+      "bvid": "BV1P6kazsEmi",
+      "ctime": 1796440509,
+      "pubdate": 1796440509,
+      "duration": 345,
+      "pic": "http://i0.hdslb.com/bfs/archive/b011c2738ba95c3868fc10a753faf732469a8126.jpg",
+      "title": "【徐静雨】76人不敌老鹰，恩比德颓废无比，马克西21中5拖累球队",
+      "recorded_at": "2026-12-05T07:37:52.393Z"
+    },
     {
       "aid": 117725724673356,
       "bvid": "BV1xjkHzFEzW",
