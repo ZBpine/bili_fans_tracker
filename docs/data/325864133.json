@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/d64642c27da984831f3511c828fc3858ca441709.jpg",
     "sign": "专治不明白，合作：dibingfa2020",
     "level": 6,
-    "archive_count": 92,
-    "like_num": 1154012,
+    "archive_count": 93,
+    "like_num": 1156494,
     "following": 173,
     "official_title": "bilibili 知名科普UP主",
-    "updated": "2026-12-05T23:14:07.226Z"
+    "updated": "2026-12-06T23:18:39.315Z"
   },
   "records": [
     {
@@ -1350,9 +1350,23 @@
     {
       "time": "2026-12-06T17:03:27.558Z",
       "fans": 475653
+    },
+    {
+      "time": "2026-12-06T23:18:39.315Z",
+      "fans": 475769
     }
   ],
   "videos": [
+    {
+      "aid": 117739700095906,
+      "bvid": "BV1trCgzTE5k",
+      "ctime": 1796565617,
+      "pubdate": 1796565616,
+      "duration": 569,
+      "pic": "http://i1.hdslb.com/bfs/archive/bcf522ea0b9a3f9266396fbf5a52e3b19fa9945b.jpg",
+      "title": "【闪客】英伟达 CUDA 在 GitHub 被开源了？两大 AI 顶刊文章精读！信息背面～",
+      "recorded_at": "2026-12-06T23:18:39.315Z"
+    },
     {
       "aid": 117733895177344,
       "bvid": "BV1AjCAz3Evi",

@@ -5,10 +5,10 @@
     "sign": "分配公平 文化包容 社会平等 舆论开放，这就是社会主义",
     "level": 6,
     "archive_count": 400,
-    "like_num": 23496931,
+    "like_num": 23498095,
     "following": 661,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-04T16:56:32.631Z"
+    "updated": "2026-12-06T23:18:39.315Z"
   },
   "records": [
     {
@@ -1350,9 +1350,23 @@
     {
       "time": "2026-12-06T17:03:27.558Z",
       "fans": 2131016
+    },
+    {
+      "time": "2026-12-06T23:18:39.315Z",
+      "fans": 2131071
     }
   ],
   "videos": [
+    {
+      "aid": 117738508982597,
+      "bvid": "BV16RCMzSEHj",
+      "ctime": 1796548176,
+      "pubdate": 1796548176,
+      "duration": 801,
+      "pic": "http://i0.hdslb.com/bfs/archive/ab9a1f6d262b6b813c9fc382df9ccd8fe9402ba6.jpg",
+      "title": "一碗免费素面，怎么就成了颜色革命？",
+      "recorded_at": "2026-12-06T23:18:39.315Z"
+    },
     {
       "aid": 117727654057374,
       "bvid": "BV1zZkszZEki",

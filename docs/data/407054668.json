@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/9a2c23800387d9c871f3b5dd3620dc1c3c50d2f9.jpg",
     "sign": "我们不是科普，我们与你一起发现",
     "level": 6,
-    "archive_count": 102,
-    "like_num": 35836618,
+    "archive_count": 103,
+    "like_num": 35936088,
     "following": 61,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-05T23:14:07.226Z"
+    "updated": "2026-12-06T23:18:39.315Z"
   },
   "records": [
     {
@@ -1014,9 +1014,23 @@
     {
       "time": "2026-12-06T17:03:27.558Z",
       "fans": 6966131
+    },
+    {
+      "time": "2026-12-06T23:18:39.315Z",
+      "fans": 6966469
     }
   ],
   "videos": [
+    {
+      "aid": 117736965414238,
+      "bvid": "BV12FCMz4EsD",
+      "ctime": 1796523726,
+      "pubdate": 1796526000,
+      "duration": 518,
+      "pic": "http://i1.hdslb.com/bfs/archive/7142aaf91b76a807bea1359295b3a22cd831eeb7.jpg",
+      "title": "盯着也能被偷光？小偷到底是怎么得手的？",
+      "recorded_at": "2026-12-06T23:18:39.315Z"
+    },
     {
       "aid": 117647375145944,
       "bvid": "BV1nzsq6BERu",
