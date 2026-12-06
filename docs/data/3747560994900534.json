@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/fa1f9b2694463ce0be1c522b0124ae9588250c5e.jpg",
     "sign": "新人up 求关注qwq",
     "level": 6,
-    "archive_count": 25,
-    "like_num": 343301,
-    "following": 16,
+    "archive_count": 26,
+    "like_num": 352742,
+    "following": 18,
     "official_title": "",
-    "updated": "2026-12-05T17:09:12.650Z"
+    "updated": "2026-12-06T17:03:27.558Z"
   },
   "records": [
     {
@@ -270,9 +270,23 @@
     {
       "time": "2026-12-06T07:24:41.064Z",
       "fans": 84606
+    },
+    {
+      "time": "2026-12-06T17:03:27.558Z",
+      "fans": 85302
     }
   ],
   "videos": [
+    {
+      "aid": 117737569388259,
+      "bvid": "BV1cbCTzUEVC",
+      "ctime": 1796533089,
+      "pubdate": 1796533402,
+      "duration": 11597,
+      "pic": "http://i1.hdslb.com/bfs/archive/f4bc5844f4d53a5940b3a9f374e30bcdcdc1fa0a.jpg",
+      "title": "让AI训练AI踢足球！9个大模型从零炼丹，结果差距大到离谱｜AI算法对抗大赛第13集",
+      "recorded_at": "2026-12-06T17:03:27.558Z"
+    },
     {
       "aid": 117732787882835,
       "bvid": "BV1YskezGEHK",

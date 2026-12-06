@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/5fad57003b0c7f22bbb377f1f19d86868210b71c.jpg",
     "sign": "",
     "level": 6,
-    "archive_count": 94,
-    "like_num": 21491860,
+    "archive_count": 95,
+    "like_num": 21664643,
     "following": 48,
     "official_title": "",
-    "updated": "2026-12-03T11:27:38.318Z"
+    "updated": "2026-12-06T17:03:27.558Z"
   },
   "records": [
     {
@@ -1010,9 +1010,23 @@
     {
       "time": "2026-12-06T07:24:41.064Z",
       "fans": 4092216
+    },
+    {
+      "time": "2026-12-06T17:03:27.558Z",
+      "fans": 4097290
     }
   ],
   "videos": [
+    {
+      "aid": 117726731310448,
+      "bvid": "BV1UikpzNEa7",
+      "ctime": 1796368111,
+      "pubdate": 1796374800,
+      "duration": 1454,
+      "pic": "http://i0.hdslb.com/bfs/archive/d14c8245801e1d588d7db25d6d2524ad5e6627e8.jpg",
+      "title": "黑夜版100人躲猫猫！奖金10万元！",
+      "recorded_at": "2026-12-06T17:03:27.558Z"
+    },
     {
       "aid": 117568455184862,
       "bvid": "BV1wq4B62EWa",
