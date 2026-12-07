@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/01fc599bc87d7dc20ac09bb941dfd100a63bc28b.jpg",
     "sign": "资讯连连看，消灭信息差。商务合作请+wx：MQZ998888",
     "level": 6,
-    "archive_count": 636,
-    "like_num": 9361794,
+    "archive_count": 637,
+    "like_num": 9367575,
     "following": 43,
     "official_title": "",
-    "updated": "2026-12-06T17:03:27.558Z"
+    "updated": "2026-12-07T21:49:19.195Z"
   },
   "records": [
     {
@@ -1454,9 +1454,23 @@
     {
       "time": "2026-12-07T07:59:06.475Z",
       "fans": 737742
+    },
+    {
+      "time": "2026-12-07T21:49:19.195Z",
+      "fans": 737754
     }
   ],
   "videos": [
+    {
+      "aid": 117745018536830,
+      "bvid": "BV1BtkQzPEsD",
+      "ctime": 1796646750,
+      "pubdate": 1796648775,
+      "duration": 1031,
+      "pic": "http://i2.hdslb.com/bfs/archive/ec9f8beddc362b4a62b6dc64d31686e66ac1de7e.jpg",
+      "title": "【参考信息第683期】困在鲁BC3986；8亿收地1.7亿出",
+      "recorded_at": "2026-12-07T21:49:19.195Z"
+    },
     {
       "aid": 117733593253349,
       "bvid": "BV1b3kYzAE4w",
