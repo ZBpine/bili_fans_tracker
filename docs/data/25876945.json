@@ -4,11 +4,11 @@
     "face": "http://i1.hdslb.com/bfs/face/d0f7a7ee34a4a45c8390eb3a07e4d7f2d70bae91.jpg",
     "sign": "爱折腾、超硬核的科技数码频道！商务合作请联系：bd@geekerwan.com",
     "level": 6,
-    "archive_count": 652,
-    "like_num": 37178071,
+    "archive_count": 653,
+    "like_num": 37198463,
     "following": 244,
     "official_title": "2025百大UP主、2024年度商业影响力奖UP主、知名UP主",
-    "updated": "2026-12-06T07:24:41.064Z"
+    "updated": "2026-12-08T07:39:29.424Z"
   },
   "records": [
     {
@@ -1466,9 +1466,23 @@
     {
       "time": "2026-12-07T21:49:19.195Z",
       "fans": 5709038
+    },
+    {
+      "time": "2026-12-08T07:39:29.424Z",
+      "fans": 5709292
     }
   ],
   "videos": [
+    {
+      "aid": 117748675905957,
+      "bvid": "BV1rXkfzFE9K",
+      "ctime": 1796702543,
+      "pubdate": 1796702543,
+      "duration": 2091,
+      "pic": "http://i2.hdslb.com/bfs/archive/e79e1e0f6886818d444873c325ba590b53a1096d.jpg",
+      "title": "用一台电脑开网吧！32人一机大挑战！",
+      "recorded_at": "2026-12-08T07:39:29.424Z"
+    },
     {
       "aid": 117717151514909,
       "bvid": "BV1KJkvzvEfP",
