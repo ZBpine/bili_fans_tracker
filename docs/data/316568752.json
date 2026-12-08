@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/1c56737dfc0deffffc31c78e0cefb0c3ecf7e000.jpg",
     "sign": "热河省蛮子，刘亦菲粉丝。商务合作微信：MQZ998888",
     "level": 6,
-    "archive_count": 1064,
-    "like_num": 43473791,
+    "archive_count": 1065,
+    "like_num": 43490425,
     "following": 179,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-08T07:39:29.424Z"
+    "updated": "2026-12-08T20:21:30.590Z"
   },
   "records": [
     {
@@ -5098,9 +5098,23 @@
     {
       "time": "2026-12-08T07:39:29.424Z",
       "fans": 2199425
+    },
+    {
+      "time": "2026-12-08T20:21:30.590Z",
+      "fans": 2199978
     }
   ],
   "videos": [
+    {
+      "aid": 117750336852269,
+      "bvid": "BV1JkCFzdEAb",
+      "ctime": 1796728493,
+      "pubdate": 1796728493,
+      "duration": 1053,
+      "pic": "http://i0.hdslb.com/bfs/archive/4c00d1b246c29dd58b01a9dd02e676bca4fd5f2f.jpg",
+      "title": "【睡前消息1141】废出口退税 补财政缺口",
+      "recorded_at": "2026-12-08T20:21:30.590Z"
+    },
     {
       "aid": 117744129284784,
       "bvid": "BV17xkSzoE3e",

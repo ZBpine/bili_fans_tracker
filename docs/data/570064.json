@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/645f6e958a0b6bf8d34a1ae396302cf112dd1a3c.jpg",
     "sign": "分配公平 文化包容 社会平等 舆论开放，这就是社会主义",
     "level": 6,
-    "archive_count": 400,
-    "like_num": 23517577,
+    "archive_count": 401,
+    "like_num": 23541736,
     "following": 661,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-06T23:18:39.315Z"
+    "updated": "2026-12-08T20:21:30.590Z"
   },
   "records": [
     {
@@ -1366,9 +1366,23 @@
     {
       "time": "2026-12-08T07:39:29.424Z",
       "fans": 2131800
+    },
+    {
+      "time": "2026-12-08T20:21:30.590Z",
+      "fans": 2132396
     }
   ],
   "videos": [
+    {
+      "aid": 117750437517482,
+      "bvid": "BV15QCFzSEca",
+      "ctime": 1796733313,
+      "pubdate": 1796735090,
+      "duration": 457,
+      "pic": "http://i0.hdslb.com/bfs/archive/741a94d76ca0cc32fd51414471db3c76573e3d5d.jpg",
+      "title": "为什么有些人如此仇视破窗自救？",
+      "recorded_at": "2026-12-08T20:21:30.590Z"
+    },
     {
       "aid": 117738508982597,
       "bvid": "BV16RCMzSEHj",

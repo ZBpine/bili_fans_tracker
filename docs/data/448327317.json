@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/dcaba26dec56f62139faf35938f98bcb9f4f4328.jpg",
     "sign": "提高工农待遇刻不容缓。",
     "level": 6,
-    "archive_count": 37,
-    "like_num": 1303942,
+    "archive_count": 38,
+    "like_num": 1304902,
     "following": 77,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-07T21:49:19.195Z"
+    "updated": "2026-12-08T20:21:30.590Z"
   },
   "records": [
     {
@@ -1438,9 +1438,23 @@
     {
       "time": "2026-12-08T07:39:29.424Z",
       "fans": 254387
+    },
+    {
+      "time": "2026-12-08T20:21:30.590Z",
+      "fans": 254403
     }
   ],
   "videos": [
+    {
+      "aid": 117750957606655,
+      "bvid": "BV1nhC8z1EMq",
+      "ctime": 1796738056,
+      "pubdate": 1796739617,
+      "duration": 343,
+      "pic": "http://i1.hdslb.com/bfs/archive/09e27625498a4e24324105a116c8c97a94232c91.jpg",
+      "title": "东京地铁推人事件，引出仇日教育？",
+      "recorded_at": "2026-12-08T20:21:30.590Z"
+    },
     {
       "aid": 117704216347790,
       "bvid": "BV1qQ1DzzEBX",
