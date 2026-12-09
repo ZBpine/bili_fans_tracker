@@ -5,10 +5,10 @@
     "sign": "大家的赛博研究生同学！分享科研进展，偶尔吃科研圈的瓜。商务号：gengtx2022",
     "level": 6,
     "archive_count": 211,
-    "like_num": 22607623,
+    "like_num": 22613826,
     "following": 58,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-06T17:03:27.558Z"
+    "updated": "2026-12-09T05:39:27.112Z"
   },
   "records": [
     {
@@ -1474,9 +1474,23 @@
     {
       "time": "2026-12-08T20:21:30.590Z",
       "fans": 2355945
+    },
+    {
+      "time": "2026-12-09T05:39:27.112Z",
+      "fans": 2356109
     }
   ],
   "videos": [
+    {
+      "aid": 117728157371246,
+      "bvid": "BV1AKkszeEmH",
+      "ctime": 1796389806,
+      "pubdate": 1796648700,
+      "duration": 270,
+      "pic": "http://i2.hdslb.com/bfs/archive/f03a4efbc7245c22fc51cbb54e4af2c84205e442.jpg",
+      "title": "武大杰青论文被网友“组团质疑”，复盘一场学术团战！",
+      "recorded_at": "2026-12-09T05:39:27.112Z"
+    },
     {
       "aid": 117721933023741,
       "bvid": "BV1DKkyzNEfj",
