@@ -5,10 +5,10 @@
     "sign": "就随便扯扯吧 商务v：ansenyao3",
     "level": 6,
     "archive_count": 331,
-    "like_num": 16817875,
+    "like_num": 16846095,
     "following": 63,
     "official_title": "科普UP主 安森垚",
-    "updated": "2026-12-07T21:49:19.195Z"
+    "updated": "2026-12-09T20:46:48.290Z"
   },
   "records": [
     {
@@ -1478,9 +1478,23 @@
     {
       "time": "2026-12-09T05:39:27.112Z",
       "fans": 1858034
+    },
+    {
+      "time": "2026-12-09T20:46:48.290Z",
+      "fans": 1859397
     }
   ],
   "videos": [
+    {
+      "aid": 117754128505637,
+      "bvid": "BV1MKCvzMEBb",
+      "ctime": 1796785919,
+      "pubdate": 1796785919,
+      "duration": 487,
+      "pic": "http://i0.hdslb.com/bfs/archive/93dff366410c4a0b50ac1caec7e901a85a497e13.jpg",
+      "title": "“东北咒语”到底是啥？",
+      "recorded_at": "2026-12-09T20:46:48.290Z"
+    },
     {
       "aid": 117715608149900,
       "bvid": "BV1bB1CzKEGU",

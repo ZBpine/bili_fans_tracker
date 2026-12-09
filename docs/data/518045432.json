@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/4438aab07b6f3c360d4c46e9f345ec987e93a1b7.jpg",
     "sign": "11万粉视频11.11更新，商务:675519014（同VX,备注）",
     "level": 6,
-    "archive_count": 245,
-    "like_num": 1468604,
-    "following": 712,
+    "archive_count": 246,
+    "like_num": 1470351,
+    "following": 711,
     "official_title": "优质游戏鉴赏家",
-    "updated": "2026-12-08T20:21:30.590Z"
+    "updated": "2026-12-09T20:46:48.290Z"
   },
   "records": [
     {
@@ -1470,9 +1470,23 @@
     {
       "time": "2026-12-09T05:39:27.112Z",
       "fans": 150695
+    },
+    {
+      "time": "2026-12-09T20:46:48.290Z",
+      "fans": 150688
     }
   ],
   "videos": [
+    {
+      "aid": 117756544420626,
+      "bvid": "BV1CZCqzgEZe",
+      "ctime": 1796822593,
+      "pubdate": 1796822951,
+      "duration": 396,
+      "pic": "http://i0.hdslb.com/bfs/archive/620c8b35a966548cd57d8736bc76066c80880a9e.jpg",
+      "title": "【爱瞻】够无限！够大！但是....够童？——无限大 公测前最后一瞻",
+      "recorded_at": "2026-12-09T20:46:48.290Z"
+    },
     {
       "aid": 117732703996612,
       "bvid": "BV1bakezqEzi",

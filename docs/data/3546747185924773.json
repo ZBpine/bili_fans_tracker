@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/474e1e522b07e1ec0c10468e96e9bcacfb8609f4.jpg",
     "sign": "AI有意思",
     "level": 6,
-    "archive_count": 86,
-    "like_num": 232276,
+    "archive_count": 87,
+    "like_num": 234293,
     "following": 23,
     "official_title": "",
-    "updated": "2026-12-09T05:39:27.112Z"
+    "updated": "2026-12-09T20:46:48.290Z"
   },
   "records": [
     {
@@ -1422,9 +1422,23 @@
     {
       "time": "2026-12-09T05:39:27.112Z",
       "fans": 50485
+    },
+    {
+      "time": "2026-12-09T20:46:48.290Z",
+      "fans": 50567
     }
   ],
   "videos": [
+    {
+      "aid": 117756829638581,
+      "bvid": "BV1RqCqz9E3b",
+      "ctime": 1796826858,
+      "pubdate": 1796826858,
+      "duration": 1129,
+      "pic": "http://i1.hdslb.com/bfs/archive/6112e2b78c2e711bbff5be918fed31c30ed18997.jpg",
+      "title": "GPT大战Claude：寓言来自人间，群星落在屎山",
+      "recorded_at": "2026-12-09T20:46:48.290Z"
+    },
     {
       "aid": 117721815650653,
       "bvid": "BV1hskrzxECv",
