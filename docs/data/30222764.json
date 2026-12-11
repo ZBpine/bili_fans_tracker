@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/8991695154e980e8986b35a78e44bf52c8173b06.jpg",
     "sign": "商务合作vx：LowenAt｜生活给我开了很多玩笑，但我都绷住了。",
     "level": 6,
-    "archive_count": 126,
-    "like_num": 30475339,
+    "archive_count": 127,
+    "like_num": 30516665,
     "following": 520,
     "official_title": "",
-    "updated": "2026-12-10T09:30:36.771Z"
+    "updated": "2026-12-11T20:46:57.182Z"
   },
   "records": [
     {
@@ -1386,9 +1386,23 @@
     {
       "time": "2026-12-11T03:22:15.823Z",
       "fans": 2143725
+    },
+    {
+      "time": "2026-12-11T20:46:57.182Z",
+      "fans": 2144299
     }
   ],
   "videos": [
+    {
+      "aid": 117767533502024,
+      "bvid": "BV1r1C4zBEni",
+      "ctime": 1796990251,
+      "pubdate": 1796990654,
+      "duration": 196,
+      "pic": "http://i2.hdslb.com/bfs/archive/bb2ad9e8637d4ef1a88c1d4092dc84ef10820940.jpg",
+      "title": "⚡布豪！人类造反了！⚡",
+      "recorded_at": "2026-12-11T20:46:57.182Z"
+    },
     {
       "aid": 117698512035599,
       "bvid": "BV1rc1jz1EdM",

@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/25ca3b7639e6e5ecdb9078d5921efe462223a2a5.jpg",
     "sign": "正经社科频道！每周随机不定期直播~商务合作v：YEJUNXshi（辛苦备注来意，平台入驻勿扰）",
     "level": 6,
-    "archive_count": 56,
-    "like_num": 1729505,
+    "archive_count": 57,
+    "like_num": 1739860,
     "following": 835,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-09T05:39:27.112Z"
+    "updated": "2026-12-11T20:46:57.182Z"
   },
   "records": [
     {
@@ -4710,9 +4710,23 @@
     {
       "time": "2026-12-11T03:22:15.823Z",
       "fans": 284720
+    },
+    {
+      "time": "2026-12-11T20:46:57.182Z",
+      "fans": 285154
     }
   ],
   "videos": [
+    {
+      "aid": 117765302132269,
+      "bvid": "BV1ZTCszdEnm",
+      "ctime": 1796956483,
+      "pubdate": 1796979600,
+      "duration": 938,
+      "pic": "http://i1.hdslb.com/bfs/archive/814654ea215a2255bad5274962f1abe399e3eb63.jpg",
+      "title": "为何AI让所有专业都变成了“钻木取火”？大学教育真的落后吗？【梗外之音23】",
+      "recorded_at": "2026-12-11T20:46:57.182Z"
+    },
     {
       "aid": 117713728969168,
       "bvid": "BV1vo1zziEmU",

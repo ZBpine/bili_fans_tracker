@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/9a2c23800387d9c871f3b5dd3620dc1c3c50d2f9.jpg",
     "sign": "我们不是科普，我们与你一起发现",
     "level": 6,
-    "archive_count": 103,
-    "like_num": 36053527,
+    "archive_count": 104,
+    "like_num": 36127581,
     "following": 61,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-10T09:30:36.771Z"
+    "updated": "2026-12-11T20:46:57.182Z"
   },
   "records": [
     {
@@ -1050,9 +1050,23 @@
     {
       "time": "2026-12-11T03:22:15.823Z",
       "fans": 6979921
+    },
+    {
+      "time": "2026-12-11T20:46:57.182Z",
+      "fans": 6984165
     }
   ],
   "videos": [
+    {
+      "aid": 117766728192286,
+      "bvid": "BV1rCCszwEzx",
+      "ctime": 1796978001,
+      "pubdate": 1796979600,
+      "duration": 425,
+      "pic": "http://i2.hdslb.com/bfs/archive/a992a8a296e8cbaa1b60d2154a062b515a15540e.jpg",
+      "title": "实拍白内障手术，医生在你的眼球里做了什么？",
+      "recorded_at": "2026-12-11T20:46:57.182Z"
+    },
     {
       "aid": 117736965414238,
       "bvid": "BV12FCMz4EsD",

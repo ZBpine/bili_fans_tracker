@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/1c56737dfc0deffffc31c78e0cefb0c3ecf7e000.jpg",
     "sign": "热河省蛮子，刘亦菲粉丝。商务合作微信：MQZ998888",
     "level": 6,
-    "archive_count": 1065,
-    "like_num": 43512603,
+    "archive_count": 1066,
+    "like_num": 43522040,
     "following": 179,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-11T03:22:15.823Z"
+    "updated": "2026-12-11T20:46:57.182Z"
   },
   "records": [
     {
@@ -5118,9 +5118,23 @@
     {
       "time": "2026-12-11T03:22:15.823Z",
       "fans": 2201330
+    },
+    {
+      "time": "2026-12-11T20:46:57.182Z",
+      "fans": 2201556
     }
   ],
   "videos": [
+    {
+      "aid": 117767567054932,
+      "bvid": "BV16UC4ziEPA",
+      "ctime": 1796990965,
+      "pubdate": 1796990964,
+      "duration": 2250,
+      "pic": "http://i2.hdslb.com/bfs/archive/e5217a55a1f93710f30ab2934bea44b11dc4e27a.jpg",
+      "title": "不朽凡人02丨 长护险来了，别错过【睡前消息1142】",
+      "recorded_at": "2026-12-11T20:46:57.182Z"
+    },
     {
       "aid": 117750336852269,
       "bvid": "BV1JkCFzdEAb",

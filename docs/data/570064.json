@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/645f6e958a0b6bf8d34a1ae396302cf112dd1a3c.jpg",
     "sign": "分配公平 文化包容 社会平等 舆论开放，这就是社会主义",
     "level": 6,
-    "archive_count": 400,
-    "like_num": 23631596,
+    "archive_count": 401,
+    "like_num": 23657654,
     "following": 661,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-11T03:22:15.823Z"
+    "updated": "2026-12-11T20:46:57.182Z"
   },
   "records": [
     {
@@ -1386,9 +1386,23 @@
     {
       "time": "2026-12-11T03:22:15.823Z",
       "fans": 2137949
+    },
+    {
+      "time": "2026-12-11T20:46:57.182Z",
+      "fans": 2138830
     }
   ],
   "videos": [
+    {
+      "aid": 117732838219238,
+      "bvid": "BV1mdkYzwEyW",
+      "ctime": 1796466800,
+      "pubdate": 1796988300,
+      "duration": 555,
+      "pic": "http://i2.hdslb.com/bfs/archive/d236d9b15aacba6c8478bfe02af4eae6b3bd65f7.jpg",
+      "title": "我童年的中美对账，骗了中国人三十年",
+      "recorded_at": "2026-12-11T20:46:57.182Z"
+    },
     {
       "aid": 117761745362630,
       "bvid": "BV1NCCJzoEUy",

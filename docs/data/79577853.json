@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/d202a8d50beb1670bff9c65c359fc7d2c5da9408.jpg",
     "sign": "研究这个时代的内容、生意、游戏和荒谬。   商务合作v：znlz1234567 ",
     "level": 6,
-    "archive_count": 403,
-    "like_num": 21628569,
+    "archive_count": 404,
+    "like_num": 21640455,
     "following": 406,
     "official_title": "2024百大UP主、知名UP主",
-    "updated": "2026-12-11T03:22:15.823Z"
+    "updated": "2026-12-11T20:46:57.182Z"
   },
   "records": [
     {
@@ -5118,9 +5118,23 @@
     {
       "time": "2026-12-11T03:22:15.823Z",
       "fans": 4298077
+    },
+    {
+      "time": "2026-12-11T20:46:57.182Z",
+      "fans": 4298487
     }
   ],
   "videos": [
+    {
+      "aid": 117766308760370,
+      "bvid": "BV1KQCxz1E6t",
+      "ctime": 1796972697,
+      "pubdate": 1796972697,
+      "duration": 23605,
+      "pic": "http://i0.hdslb.com/bfs/archive/7da5a15465851111f9a7ff60a92baf703108f99c.jpg",
+      "title": "【直播回放】一起看TGA 2026年12月11日08点场",
+      "recorded_at": "2026-12-11T20:46:57.182Z"
+    },
     {
       "aid": 117762181567962,
       "bvid": "BV16YCEzyEp7",

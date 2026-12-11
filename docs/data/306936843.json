@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/c48ae21d7e98c746d8219a215744a9ad5320d102.jpg",
     "sign": "总揽体育、独到见解！商务合作联系 V： 18818184418直播带货联系 V：632238459",
     "level": 6,
-    "archive_count": 6611,
-    "like_num": 19431138,
+    "archive_count": 6613,
+    "like_num": 19438593,
     "following": 223,
     "official_title": "2025百大UP主、2024直播年度人气奖UP主、直播高能主播",
-    "updated": "2026-12-09T20:46:48.290Z"
+    "updated": "2026-12-11T20:46:57.182Z"
   },
   "records": [
     {
@@ -638,9 +638,33 @@
     {
       "time": "2026-12-11T03:22:15.823Z",
       "fans": 1798723
+    },
+    {
+      "time": "2026-12-11T20:46:57.182Z",
+      "fans": 1798744
     }
   ],
   "videos": [
+    {
+      "aid": 117766375998324,
+      "bvid": "BV1D1CxzSEKL",
+      "ctime": 1796973023,
+      "pubdate": 1796973819,
+      "duration": 445,
+      "pic": "http://i2.hdslb.com/bfs/archive/a93ba1575e15e0bfd74400724a8be1b531e3d1e9.jpg",
+      "title": "【徐静雨】CF专升本预计要爆，国民级IP新领域开辟之作！",
+      "recorded_at": "2026-12-11T20:46:57.182Z"
+    },
+    {
+      "aid": 117765872550867,
+      "bvid": "BV1wcC4zzE9Z",
+      "ctime": 1796965386,
+      "pubdate": 1796965386,
+      "duration": 391,
+      "pic": "http://i2.hdslb.com/bfs/archive/64d5c1948ecf5dedb626e804cb4afc96b5246f62.jpg",
+      "title": "【徐静雨】gta6名不副实，影之刃零实至名归！国产二游集体发威！",
+      "recorded_at": "2026-12-11T20:46:57.182Z"
+    },
     {
       "aid": 117731512943412,
       "bvid": "BV1P6kazsEmi",

@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/fa1f9b2694463ce0be1c522b0124ae9588250c5e.jpg",
     "sign": "新人up 求关注qwq",
     "level": 6,
-    "archive_count": 26,
-    "like_num": 361567,
+    "archive_count": 27,
+    "like_num": 368771,
     "following": 18,
     "official_title": "",
-    "updated": "2026-12-11T03:22:15.823Z"
+    "updated": "2026-12-11T20:46:57.182Z"
   },
   "records": [
     {
@@ -310,9 +310,23 @@
     {
       "time": "2026-12-11T03:22:15.823Z",
       "fans": 87233
+    },
+    {
+      "time": "2026-12-11T20:46:57.182Z",
+      "fans": 87928
     }
   ],
   "videos": [
+    {
+      "aid": 117767449609250,
+      "bvid": "BV1HWCtzkEzD",
+      "ctime": 1796988745,
+      "pubdate": 1796988745,
+      "duration": 3242,
+      "pic": "http://i2.hdslb.com/bfs/archive/61f5100b067ee6615e2dca08d58f16894b218726.jpg",
+      "title": "我让8个ai比谁能写出bug最多的代码！｜AI算法对抗大赛第14集 电梯埋雷",
+      "recorded_at": "2026-12-11T20:46:57.182Z"
+    },
     {
       "aid": 117737569388259,
       "bvid": "BV1cbCTzUEVC",
