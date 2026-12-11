@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/8cfab8f2f7b04768d878d7ffa7ba51c562248e02.jpg",
     "sign": "大家的赛博研究生同学！分享科研进展，偶尔吃科研圈的瓜。商务号：gengtx2022",
     "level": 6,
-    "archive_count": 211,
-    "like_num": 22627984,
+    "archive_count": 212,
+    "like_num": 22634878,
     "following": 58,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-10T09:30:36.771Z"
+    "updated": "2026-12-11T03:22:15.823Z"
   },
   "records": [
     {
@@ -1486,9 +1486,23 @@
     {
       "time": "2026-12-10T09:30:36.771Z",
       "fans": 2356743
+    },
+    {
+      "time": "2026-12-11T03:22:15.823Z",
+      "fans": 2357111
     }
   ],
   "videos": [
+    {
+      "aid": 117761074272499,
+      "bvid": "BV1pPC7z1Ez9",
+      "ctime": 1796892600,
+      "pubdate": 1796893200,
+      "duration": 4439,
+      "pic": "http://i1.hdslb.com/bfs/archive/34d8fb314c9da63a5b683d875c1adc33b8bffde3.jpg",
+      "title": "让顶刊撤稿、院长卸任，学术圈“鲶鱼”耿同学，如何钓打学术造假！",
+      "recorded_at": "2026-12-11T03:22:15.823Z"
+    },
     {
       "aid": 117728157371246,
       "bvid": "BV1AKkszeEmH",

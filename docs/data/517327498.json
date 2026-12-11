@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/4e5d0a51273fe3f8fabc700b6a71bb8a38c9e21e.jpg",
     "sign": "工作邮箱：xfluoxiang@hotmail.com",
     "level": 6,
-    "archive_count": 513,
-    "like_num": 101385716,
+    "archive_count": 514,
+    "like_num": 101463487,
     "following": 19,
     "official_title": "2025百大UP主、中国政法大学教授、2020年度最高人气UP主",
-    "updated": "2026-12-09T20:46:48.290Z"
+    "updated": "2026-12-11T03:22:15.823Z"
   },
   "records": [
     {
@@ -1382,9 +1382,23 @@
     {
       "time": "2026-12-10T09:30:36.771Z",
       "fans": 32180936
+    },
+    {
+      "time": "2026-12-11T03:22:15.823Z",
+      "fans": 32185709
     }
   ],
   "videos": [
+    {
+      "aid": 117758339586151,
+      "bvid": "BV192CrzPEoK",
+      "ctime": 1796850038,
+      "pubdate": 1796871600,
+      "duration": 730,
+      "pic": "http://i2.hdslb.com/bfs/archive/a0a950ed6fd6c894951aedb278c8a16a11f7f672.jpg",
+      "title": "【罗翔】纽约华人厨师遇害案：未成年之恶，惩罚还是矫正？",
+      "recorded_at": "2026-12-11T03:22:15.823Z"
+    },
     {
       "aid": 117738005667678,
       "bvid": "BV1nvCuzpEhf",

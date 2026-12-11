@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/645f6e958a0b6bf8d34a1ae396302cf112dd1a3c.jpg",
     "sign": "分配公平 文化包容 社会平等 舆论开放，这就是社会主义",
     "level": 6,
-    "archive_count": 399,
-    "like_num": 23608893,
+    "archive_count": 400,
+    "like_num": 23631596,
     "following": 661,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-10T09:30:36.771Z"
+    "updated": "2026-12-11T03:22:15.823Z"
   },
   "records": [
     {
@@ -1382,9 +1382,23 @@
     {
       "time": "2026-12-10T09:30:36.771Z",
       "fans": 2137423
+    },
+    {
+      "time": "2026-12-11T03:22:15.823Z",
+      "fans": 2137949
     }
   ],
   "videos": [
+    {
+      "aid": 117761745362630,
+      "bvid": "BV1NCCJzoEUy",
+      "ctime": 1796905254,
+      "pubdate": 1796911401,
+      "duration": 553,
+      "pic": "http://i1.hdslb.com/bfs/archive/521ed49a3d7ab8f9e779118594a341c2957ae6e4.jpg",
+      "title": "滑县米贵：多吃一碗米饭，为什么成了严重违纪？",
+      "recorded_at": "2026-12-11T03:22:15.823Z"
+    },
     {
       "aid": 117750437517482,
       "bvid": "BV15QCFzSEca",

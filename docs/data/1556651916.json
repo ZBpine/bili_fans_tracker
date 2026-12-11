@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/01fc599bc87d7dc20ac09bb941dfd100a63bc28b.jpg",
     "sign": "资讯连连看，消灭信息差。商务合作请+wx：MQZ998888",
     "level": 6,
-    "archive_count": 637,
-    "like_num": 9374619,
+    "archive_count": 638,
+    "like_num": 9380573,
     "following": 43,
     "official_title": "",
-    "updated": "2026-12-10T09:30:36.771Z"
+    "updated": "2026-12-11T03:22:15.823Z"
   },
   "records": [
     {
@@ -1478,9 +1478,23 @@
     {
       "time": "2026-12-10T09:30:36.771Z",
       "fans": 737810
+    },
+    {
+      "time": "2026-12-11T03:22:15.823Z",
+      "fans": 737859
     }
   ],
   "videos": [
+    {
+      "aid": 117761913258451,
+      "bvid": "BV1TZCEzbEdS",
+      "ctime": 1796906659,
+      "pubdate": 1796906658,
+      "duration": 986,
+      "pic": "http://i0.hdslb.com/bfs/archive/daa69966c176c4b9bcfb770b7d7767866edec8ee.jpg",
+      "title": "【参考信息第684期】拖欠人才补贴；多盛一碗米饭",
+      "recorded_at": "2026-12-11T03:22:15.823Z"
+    },
     {
       "aid": 117745018536830,
       "bvid": "BV1BtkQzPEsD",

@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/4438aab07b6f3c360d4c46e9f345ec987e93a1b7.jpg",
     "sign": "11万粉视频11.11更新，商务:675519014（同VX,备注）",
     "level": 6,
-    "archive_count": 246,
-    "like_num": 1470351,
-    "following": 711,
+    "archive_count": 247,
+    "like_num": 1480605,
+    "following": 712,
     "official_title": "优质游戏鉴赏家",
-    "updated": "2026-12-09T20:46:48.290Z"
+    "updated": "2026-12-11T03:22:15.823Z"
   },
   "records": [
     {
@@ -1478,9 +1478,23 @@
     {
       "time": "2026-12-10T09:30:36.771Z",
       "fans": 150678
+    },
+    {
+      "time": "2026-12-11T03:22:15.823Z",
+      "fans": 150841
     }
   ],
   "videos": [
+    {
+      "aid": 117755621738957,
+      "bvid": "BV1CiCiziEEE",
+      "ctime": 1796808484,
+      "pubdate": 1796893200,
+      "duration": 744,
+      "pic": "http://i1.hdslb.com/bfs/archive/504ab6599b94363f0b46210cdcc1da5f6d0eeb80.jpg",
+      "title": "【盘点】今年乐坛拉完了，但2026年3A游戏的配乐夯爆了！！",
+      "recorded_at": "2026-12-11T03:22:15.823Z"
+    },
     {
       "aid": 117756544420626,
       "bvid": "BV1CZCqzgEZe",
