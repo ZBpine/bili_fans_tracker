@@ -1486,9 +1486,23 @@
     {
       "time": "2026-12-11T20:46:57.182Z",
       "fans": 1611716
+    },
+    {
+      "time": "2026-12-12T11:01:06.038Z",
+      "fans": 1613980
     }
   ],
   "videos": [
+    {
+      "aid": 117762852656607,
+      "bvid": "BV1pGCHzdErG",
+      "ctime": 1796919263,
+      "pubdate": 1796958000,
+      "duration": 1233,
+      "pic": "http://i1.hdslb.com/bfs/archive/6420730cc47ce145aedd6c44690ad5927225b105.jpg",
+      "title": "【漫士】宇宙中找不到外星人，意味着我们的未来很危险",
+      "recorded_at": "2026-12-12T11:01:06.038Z"
+    },
     {
       "aid": 117697203410305,
       "bvid": "BV1pB15zkET9",
