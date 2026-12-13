@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/8cfab8f2f7b04768d878d7ffa7ba51c562248e02.jpg",
     "sign": "大家的赛博研究生同学！分享科研进展，偶尔吃科研圈的瓜。商务号：gengtx2022",
     "level": 6,
-    "archive_count": 212,
-    "like_num": 22641178,
+    "archive_count": 213,
+    "like_num": 22703002,
     "following": 58,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-11T20:46:57.182Z"
+    "updated": "2026-12-13T02:49:52.586Z"
   },
   "records": [
     {
@@ -1498,9 +1498,23 @@
     {
       "time": "2026-12-12T11:01:06.038Z",
       "fans": 2358297
+    },
+    {
+      "time": "2026-12-13T02:49:52.586Z",
+      "fans": 2359769
     }
   ],
   "videos": [
+    {
+      "aid": 117751779690964,
+      "bvid": "BV1djCbzKEo7",
+      "ctime": 1796750243,
+      "pubdate": 1797037440,
+      "duration": 226,
+      "pic": "http://i1.hdslb.com/bfs/archive/6bbef51e7a1218f8db7176f9cc5a0d23046faa0d.jpg",
+      "title": "好假的Nature！来自深圳大学医学院院长杰青！",
+      "recorded_at": "2026-12-13T02:49:52.586Z"
+    },
     {
       "aid": 117761074272499,
       "bvid": "BV1pPC7z1Ez9",

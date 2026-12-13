@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/4438aab07b6f3c360d4c46e9f345ec987e93a1b7.jpg",
     "sign": "11万粉视频11.11更新，商务:675519014（同VX,备注）",
     "level": 6,
-    "archive_count": 248,
-    "like_num": 1487499,
+    "archive_count": 249,
+    "like_num": 1490702,
     "following": 712,
     "official_title": "优质游戏鉴赏家",
-    "updated": "2026-12-11T20:46:57.182Z"
+    "updated": "2026-12-13T02:49:52.586Z"
   },
   "records": [
     {
@@ -1490,9 +1490,23 @@
     {
       "time": "2026-12-12T11:01:06.038Z",
       "fans": 150972
+    },
+    {
+      "time": "2026-12-13T02:49:52.586Z",
+      "fans": 150982
     }
   ],
   "videos": [
+    {
+      "aid": 117772465996036,
+      "bvid": "BV1t7yPzpEku",
+      "ctime": 1797065328,
+      "pubdate": 1797066074,
+      "duration": 277,
+      "pic": "http://i1.hdslb.com/bfs/archive/3b410051b89443171bcb067773631f481804625a.jpg",
+      "title": "【爱瞻】三亿手柄的枪战梦想？——穿越火线潜伏  TGA新片解析",
+      "recorded_at": "2026-12-13T02:49:52.586Z"
+    },
     {
       "aid": 117767583827380,
       "bvid": "BV1zmC4zTEdi",
