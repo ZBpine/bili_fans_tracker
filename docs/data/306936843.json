@@ -650,9 +650,23 @@
     {
       "time": "2026-12-13T02:49:52.586Z",
       "fans": 1799035
+    },
+    {
+      "time": "2026-12-13T17:30:18.840Z",
+      "fans": 1799187
     }
   ],
   "videos": [
+    {
+      "aid": 117776962290095,
+      "bvid": "BV1JoCkzjEnS",
+      "ctime": 1797134109,
+      "pubdate": 1797134109,
+      "duration": 345,
+      "pic": "http://i2.hdslb.com/bfs/archive/42bb87b4c9fd76142d071dacf66471503b96298e.jpg",
+      "title": "【徐静雨】09双雄再会师，库里豪取3连胜！哈登去马刺已进入倒计时",
+      "recorded_at": "2026-12-13T17:30:18.840Z"
+    },
     {
       "aid": 117771409097644,
       "bvid": "BV1iBywzcEfk",

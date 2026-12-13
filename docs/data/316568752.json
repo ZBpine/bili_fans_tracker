@@ -5130,9 +5130,23 @@
     {
       "time": "2026-12-13T02:49:52.586Z",
       "fans": 2201820
+    },
+    {
+      "time": "2026-12-13T17:30:18.840Z",
+      "fans": 2201953
     }
   ],
   "videos": [
+    {
+      "aid": 117779378215668,
+      "bvid": "BV1oUC1zEEef",
+      "ctime": 1797171658,
+      "pubdate": 1797171657,
+      "duration": 1178,
+      "pic": "http://i1.hdslb.com/bfs/archive/57c7380b0c024a7312727983c265c3cd9cbc5d56.jpg",
+      "title": "【睡前消息1143】 媒体的吹牛税   两碗米饭还回去了",
+      "recorded_at": "2026-12-13T17:30:18.840Z"
+    },
     {
       "aid": 117767567054932,
       "bvid": "BV16UC4ziEPA",
