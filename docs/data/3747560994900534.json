@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/fa1f9b2694463ce0be1c522b0124ae9588250c5e.jpg",
     "sign": "新人up 求关注qwq",
     "level": 6,
-    "archive_count": 27,
-    "like_num": 376667,
+    "archive_count": 28,
+    "like_num": 389239,
     "following": 18,
     "official_title": "",
-    "updated": "2026-12-13T02:49:52.586Z"
+    "updated": "2026-12-14T07:47:37.645Z"
   },
   "records": [
     {
@@ -326,9 +326,23 @@
     {
       "time": "2026-12-13T17:30:18.840Z",
       "fans": 91155
+    },
+    {
+      "time": "2026-12-14T07:47:37.645Z",
+      "fans": 91796
     }
   ],
   "videos": [
+    {
+      "aid": 117777851482513,
+      "bvid": "BV13jC1z3Efb",
+      "ctime": 1797147559,
+      "pubdate": 1797147559,
+      "duration": 1417,
+      "pic": "http://i2.hdslb.com/bfs/archive/0ed3e89a8ebda33865f5cff6ce4dd122ca1e7d06.jpg",
+      "title": "冷知识：这是世界上最强的AI（gpt 6.3 astra测评）",
+      "recorded_at": "2026-12-14T07:47:37.645Z"
+    },
     {
       "aid": 117767449609250,
       "bvid": "BV1HWCtzkEzD",

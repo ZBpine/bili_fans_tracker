@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/645f6e958a0b6bf8d34a1ae396302cf112dd1a3c.jpg",
     "sign": "分配公平 文化包容 社会平等 舆论开放，这就是社会主义",
     "level": 6,
-    "archive_count": 401,
-    "like_num": 23674254,
+    "archive_count": 402,
+    "like_num": 23710671,
     "following": 661,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-13T02:49:52.586Z"
+    "updated": "2026-12-14T07:47:37.645Z"
   },
   "records": [
     {
@@ -1402,9 +1402,23 @@
     {
       "time": "2026-12-13T17:30:18.840Z",
       "fans": 2139987
+    },
+    {
+      "time": "2026-12-14T07:47:37.645Z",
+      "fans": 2141237
     }
   ],
   "videos": [
+    {
+      "aid": 117778572906909,
+      "bvid": "BV1o1CCzkEer",
+      "ctime": 1797158979,
+      "pubdate": 1797159663,
+      "duration": 642,
+      "pic": "http://i1.hdslb.com/bfs/archive/121b8f164a05640d7d5522b738b4f6ece6a5da23.jpg",
+      "title": "小红书上的封建迷信，已经到了我看不懂的地步了",
+      "recorded_at": "2026-12-14T07:47:37.645Z"
+    },
     {
       "aid": 117732838219238,
       "bvid": "BV1mdkYzwEyW",

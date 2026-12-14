@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/dcaba26dec56f62139faf35938f98bcb9f4f4328.jpg",
     "sign": "提高工农待遇刻不容缓。",
     "level": 6,
-    "archive_count": 38,
-    "like_num": 1307671,
-    "following": 77,
+    "archive_count": 39,
+    "like_num": 1309102,
+    "following": 76,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-13T02:49:52.586Z"
+    "updated": "2026-12-14T07:47:37.645Z"
   },
   "records": [
     {
@@ -1474,9 +1474,23 @@
     {
       "time": "2026-12-13T17:30:18.840Z",
       "fans": 254387
+    },
+    {
+      "time": "2026-12-14T07:47:37.645Z",
+      "fans": 254370
     }
   ],
   "videos": [
+    {
+      "aid": 117778489017441,
+      "bvid": "BV1RmCCz3E7n",
+      "ctime": 1797159259,
+      "pubdate": 1797159259,
+      "duration": 457,
+      "pic": "http://i0.hdslb.com/bfs/archive/48114d3c0b1078672a2abb1f21d9813e9fcf9c18.jpg",
+      "title": "梁杰财先生遇害，右翼趁机狂欢！",
+      "recorded_at": "2026-12-14T07:47:37.645Z"
+    },
     {
       "aid": 117750957606655,
       "bvid": "BV1nhC8z1EMq",
