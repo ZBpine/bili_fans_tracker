@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/6d7c9ef4e2d3147528c5d161f51bf5d604568de1.jpg",
     "sign": "分享科学的快乐和美！\n小号:毕导\n商务联系：s1012295607",
     "level": 6,
-    "archive_count": 175,
-    "like_num": 22032968,
+    "archive_count": 176,
+    "like_num": 22048761,
     "following": 57,
     "official_title": "bilibili 知名科普UP主",
-    "updated": "2026-12-13T02:49:52.586Z"
+    "updated": "2026-12-15T04:59:54.498Z"
   },
   "records": [
     {
@@ -1406,9 +1406,23 @@
     {
       "time": "2026-12-14T07:47:37.645Z",
       "fans": 2707264
+    },
+    {
+      "time": "2026-12-15T04:59:54.498Z",
+      "fans": 2707954
     }
   ],
   "videos": [
+    {
+      "aid": 117784159719779,
+      "bvid": "BV1eXCRzqE3z",
+      "ctime": 1797243747,
+      "pubdate": 1797247765,
+      "duration": 340,
+      "pic": "http://i0.hdslb.com/bfs/archive/1afb3236b3e7fe992f97525dd4ee4c0f7cb1613a.jpg",
+      "title": "AI都能手搓分子了？那我读博受的苦算什么...",
+      "recorded_at": "2026-12-15T04:59:54.498Z"
+    },
     {
       "aid": 117714601385534,
       "bvid": "BV1Db1rzYEYc",

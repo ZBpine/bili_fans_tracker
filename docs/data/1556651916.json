@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/01fc599bc87d7dc20ac09bb941dfd100a63bc28b.jpg",
     "sign": "资讯连连看，消灭信息差。商务合作请+wx：MQZ998888",
     "level": 6,
-    "archive_count": 639,
-    "like_num": 9392362,
+    "archive_count": 640,
+    "like_num": 9400320,
     "following": 43,
     "official_title": "",
-    "updated": "2026-12-14T07:47:37.645Z"
+    "updated": "2026-12-15T04:59:54.498Z"
   },
   "records": [
     {
@@ -1502,9 +1502,23 @@
     {
       "time": "2026-12-14T07:47:37.645Z",
       "fans": 738046
+    },
+    {
+      "time": "2026-12-15T04:59:54.498Z",
+      "fans": 738200
     }
   ],
   "videos": [
+    {
+      "aid": 117784629481122,
+      "bvid": "BV16eCRzSEyL",
+      "ctime": 1797251180,
+      "pubdate": 1797251179,
+      "duration": 985,
+      "pic": "http://i2.hdslb.com/bfs/archive/ca78f135edd5455a9ba73656bc82e40439d3ecf6.jpg",
+      "title": "【参考信息第686期】濒死猪产业链；贾跃亭不造车",
+      "recorded_at": "2026-12-15T04:59:54.498Z"
+    },
     {
       "aid": 117773137151161,
       "bvid": "BV1bQywzHEfY",

@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/4438aab07b6f3c360d4c46e9f345ec987e93a1b7.jpg",
     "sign": "你如果能飞那就太好了，我会把你打下来做成晚餐/商务:675519014（同VX,备注）",
     "level": 6,
-    "archive_count": 249,
-    "like_num": 1492267,
+    "archive_count": 250,
+    "like_num": 1495708,
     "following": 713,
     "official_title": "优质游戏鉴赏家",
-    "updated": "2026-12-14T07:47:37.645Z"
+    "updated": "2026-12-15T04:59:54.498Z"
   },
   "records": [
     {
@@ -1502,9 +1502,23 @@
     {
       "time": "2026-12-14T07:47:37.645Z",
       "fans": 150994
+    },
+    {
+      "time": "2026-12-15T04:59:54.498Z",
+      "fans": 151096
     }
   ],
   "videos": [
+    {
+      "aid": 117784377886201,
+      "bvid": "BV1N4CRzxEEQ",
+      "ctime": 1797247576,
+      "pubdate": 1797247576,
+      "duration": 592,
+      "pic": "http://i1.hdslb.com/bfs/archive/e66eb21f21669e8606f8085743a284be330e1358.jpg",
+      "title": "【TaIkGN】这期不串直接考——影之刃零（已年度动作）",
+      "recorded_at": "2026-12-15T04:59:54.498Z"
+    },
     {
       "aid": 117772465996036,
       "bvid": "BV1t7yPzpEku",
