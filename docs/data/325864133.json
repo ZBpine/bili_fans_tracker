@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/d64642c27da984831f3511c828fc3858ca441709.jpg",
     "sign": "专治不明白，合作：dibingfa2020",
     "level": 6,
-    "archive_count": 94,
-    "like_num": 1162257,
+    "archive_count": 95,
+    "like_num": 1163297,
     "following": 173,
     "official_title": "bilibili 知名科普UP主",
-    "updated": "2026-12-15T04:59:54.498Z"
+    "updated": "2026-12-16T12:19:41.568Z"
   },
   "records": [
     {
@@ -1414,9 +1414,33 @@
     {
       "time": "2026-12-16T01:05:48.976Z",
       "fans": 477167
+    },
+    {
+      "time": "2026-12-16T12:19:41.568Z",
+      "fans": 477208
     }
   ],
   "videos": [
+    {
+      "aid": 117795585001412,
+      "bvid": "BV1a9mmztEaN",
+      "ctime": 1797418351,
+      "pubdate": 1797418351,
+      "duration": 361,
+      "pic": "http://i1.hdslb.com/bfs/archive/a77ba507f45b87136b956299f3d71b3e1340d7c4.jpg",
+      "title": "【闪客】是时候捋一捋 AI 生成视频这件事了，GPT-6.3 生成的视频和原来一样吗？",
+      "recorded_at": "2026-12-16T12:19:41.568Z"
+    },
+    {
+      "aid": 117790400972433,
+      "bvid": "BV12EUKzNEnK",
+      "ctime": 1797339290,
+      "pubdate": 1797339290,
+      "duration": 886,
+      "pic": "http://i1.hdslb.com/bfs/archive/413b1b35b3adaa4c5084015f7d09951381379b65.jpg",
+      "title": "【闪客】深入拆解 AlphaGo，那个神奇的 37 手是怎么下出来的？",
+      "recorded_at": "2026-12-16T12:19:41.568Z"
+    },
     {
       "aid": 117739700095906,
       "bvid": "BV1trCgzTE5k",
