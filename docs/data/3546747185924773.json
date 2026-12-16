@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/474e1e522b07e1ec0c10468e96e9bcacfb8609f4.jpg",
     "sign": "AI有意思",
     "level": 6,
-    "archive_count": 88,
-    "like_num": 241769,
+    "archive_count": 89,
+    "like_num": 244863,
     "following": 23,
     "official_title": "",
-    "updated": "2026-12-16T01:05:48.976Z"
+    "updated": "2026-12-16T21:41:30.402Z"
   },
   "records": [
     {
@@ -1466,9 +1466,23 @@
     {
       "time": "2026-12-16T12:19:41.568Z",
       "fans": 51627
+    },
+    {
+      "time": "2026-12-16T21:41:30.402Z",
+      "fans": 51725
     }
   ],
   "videos": [
+    {
+      "aid": 117795450787682,
+      "bvid": "BV1zrmmziEai",
+      "ctime": 1797416072,
+      "pubdate": 1797416071,
+      "duration": 203,
+      "pic": "http://i2.hdslb.com/bfs/archive/fdf2e91392619a405acfbc57e29c69f5de8b253d.jpg",
+      "title": "DeepSeek-Flash-1214：一次常规更新",
+      "recorded_at": "2026-12-16T21:41:30.402Z"
+    },
     {
       "aid": 117784042281329,
       "bvid": "BV19KCXzcEQh",
