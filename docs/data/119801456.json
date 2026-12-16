@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/57550946b06a4a9c24a70a1b7159c25ad7bdf383.jpg",
     "sign": "一直踏入河流",
     "level": 6,
-    "archive_count": 484,
-    "like_num": 6222317,
+    "archive_count": 485,
+    "like_num": 6227576,
     "following": 4999,
     "official_title": "bilibili 知名UP主 、新星UP主",
-    "updated": "2026-12-15T04:59:54.498Z"
+    "updated": "2026-12-16T01:05:48.976Z"
   },
   "records": [
     {
@@ -238,9 +238,23 @@
     {
       "time": "2026-12-15T04:59:54.498Z",
       "fans": 1478964
+    },
+    {
+      "time": "2026-12-16T01:05:48.976Z",
+      "fans": 1479166
     }
   ],
   "videos": [
+    {
+      "aid": 117789880753636,
+      "bvid": "BV1vWUTzSEc2",
+      "ctime": 1797331623,
+      "pubdate": 1797332400,
+      "duration": 2257,
+      "pic": "http://i2.hdslb.com/bfs/archive/8cc8447f2a762494d0ae69b82a5d3ac58dacb471.jpg",
+      "title": "炒股半年，大梦一场",
+      "recorded_at": "2026-12-16T01:05:48.976Z"
+    },
     {
       "aid": 117671249058513,
       "bvid": "BV1ZZyZz9ET9",

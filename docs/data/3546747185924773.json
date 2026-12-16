@@ -5,10 +5,10 @@
     "sign": "AI有意思",
     "level": 6,
     "archive_count": 88,
-    "like_num": 241007,
+    "like_num": 241769,
     "following": 23,
     "official_title": "",
-    "updated": "2026-12-14T07:47:37.645Z"
+    "updated": "2026-12-16T01:05:48.976Z"
   },
   "records": [
     {
@@ -1458,9 +1458,23 @@
     {
       "time": "2026-12-15T04:59:54.498Z",
       "fans": 51351
+    },
+    {
+      "time": "2026-12-16T01:05:48.976Z",
+      "fans": 51534
     }
   ],
   "videos": [
+    {
+      "aid": 117784042281329,
+      "bvid": "BV19KCXzcEQh",
+      "ctime": 1797242111,
+      "pubdate": 1797242111,
+      "duration": 363,
+      "pic": "http://i1.hdslb.com/bfs/archive/99f92d97fb16a24eb525863e5c4694c86656215a.jpg",
+      "title": "GPT6.3Astra，速通第一代屎山",
+      "recorded_at": "2026-12-16T01:05:48.976Z"
+    },
     {
       "aid": 117756829638581,
       "bvid": "BV1RqCqz9E3b",

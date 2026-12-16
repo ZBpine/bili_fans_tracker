@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/1c56737dfc0deffffc31c78e0cefb0c3ecf7e000.jpg",
     "sign": "热河省蛮子，刘亦菲粉丝。商务合作微信：MQZ998888",
     "level": 6,
-    "archive_count": 1068,
-    "like_num": 43562908,
+    "archive_count": 1069,
+    "like_num": 43574731,
     "following": 180,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-15T04:59:54.498Z"
+    "updated": "2026-12-16T01:05:48.976Z"
   },
   "records": [
     {
@@ -5142,9 +5142,23 @@
     {
       "time": "2026-12-15T04:59:54.498Z",
       "fans": 2202675
+    },
+    {
+      "time": "2026-12-16T01:05:48.976Z",
+      "fans": 2202774
     }
   ],
   "videos": [
+    {
+      "aid": 117790082079427,
+      "bvid": "BV1drUKzEE8h",
+      "ctime": 1797335509,
+      "pubdate": 1797336952,
+      "duration": 1510,
+      "pic": "http://i2.hdslb.com/bfs/archive/15f295a89625ea9a017a24b66d9cea8cace914a7.jpg",
+      "title": "【睡前消息1144】捏土耳其软柿子 听印尼总统八卦",
+      "recorded_at": "2026-12-16T01:05:48.976Z"
+    },
     {
       "aid": 117779378215668,
       "bvid": "BV1oUC1zEEef",
