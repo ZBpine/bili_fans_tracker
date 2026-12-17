@@ -1526,9 +1526,23 @@
     {
       "time": "2026-12-17T09:41:53.224Z",
       "fans": 738403
+    },
+    {
+      "time": "2026-12-17T16:30:14.785Z",
+      "fans": 738434
     }
   ],
   "videos": [
+    {
+      "aid": 117801826126113,
+      "bvid": "BV1SimZzSEVs",
+      "ctime": 1797513436,
+      "pubdate": 1797513436,
+      "duration": 972,
+      "pic": "http://i2.hdslb.com/bfs/archive/89b329d63c823b95d92078b6b1432ade3fd35271.jpg",
+      "title": "【参考信息第687期】扩内需≠短期刺激；拒绝迟到的道歉",
+      "recorded_at": "2026-12-17T16:30:14.785Z"
+    },
     {
       "aid": 117784629481122,
       "bvid": "BV16eCRzSEyL",

@@ -1534,9 +1534,23 @@
     {
       "time": "2026-12-17T09:41:53.224Z",
       "fans": 2368259
+    },
+    {
+      "time": "2026-12-17T16:30:14.785Z",
+      "fans": 2369623
     }
   ],
   "videos": [
+    {
+      "aid": 117782280667965,
+      "bvid": "BV1JGCQzMEeF",
+      "ctime": 1797215812,
+      "pubdate": 1797473400,
+      "duration": 221,
+      "pic": "http://i0.hdslb.com/bfs/archive/486310aea51d138ee8f12890a42201f0bb1c7b0d.jpg",
+      "title": "复旦副教授用Excel列公式编数据，公式忘删了，上传官网了！",
+      "recorded_at": "2026-12-17T16:30:14.785Z"
+    },
     {
       "aid": 117751779690964,
       "bvid": "BV1djCbzKEo7",
