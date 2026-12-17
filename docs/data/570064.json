@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/645f6e958a0b6bf8d34a1ae396302cf112dd1a3c.jpg",
     "sign": "分配公平 文化包容 社会平等 舆论开放，这就是社会主义",
     "level": 6,
-    "archive_count": 402,
-    "like_num": 23753742,
+    "archive_count": 403,
+    "like_num": 23761201,
     "following": 662,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-16T21:41:30.402Z"
+    "updated": "2026-12-17T09:41:53.224Z"
   },
   "records": [
     {
@@ -1426,9 +1426,23 @@
     {
       "time": "2026-12-17T02:20:27.823Z",
       "fans": 2145216
+    },
+    {
+      "time": "2026-12-17T09:41:53.224Z",
+      "fans": 2145438
     }
   ],
   "videos": [
+    {
+      "aid": 117796172207877,
+      "bvid": "BV1HpmDzjEM4",
+      "ctime": 1797433637,
+      "pubdate": 1797500400,
+      "duration": 708,
+      "pic": "http://i2.hdslb.com/bfs/archive/9d36be0b6d48a1edecd21ced29813d3e7b1b557e.jpg",
+      "title": "“章北海你啥时候去西雅图啊？”",
+      "recorded_at": "2026-12-17T09:41:53.224Z"
+    },
     {
       "aid": 117778572906909,
       "bvid": "BV1o1CCzkEer",
