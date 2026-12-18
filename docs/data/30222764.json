@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/8991695154e980e8986b35a78e44bf52c8173b06.jpg",
     "sign": "商务合作vx：LowenAt｜生活给我开了很多玩笑，但我都绷住了。",
     "level": 6,
-    "archive_count": 127,
-    "like_num": 30572383,
+    "archive_count": 128,
+    "like_num": 30627114,
     "following": 520,
     "official_title": "",
-    "updated": "2026-12-16T21:41:30.402Z"
+    "updated": "2026-12-18T00:34:23.791Z"
   },
   "records": [
     {
@@ -1438,9 +1438,23 @@
     {
       "time": "2026-12-17T21:10:44.984Z",
       "fans": 2147954
+    },
+    {
+      "time": "2026-12-18T00:34:23.791Z",
+      "fans": 2148064
     }
   ],
   "videos": [
+    {
+      "aid": 117796675590126,
+      "bvid": "BV1K8mSzXEfy",
+      "ctime": 1797434991,
+      "pubdate": 1797472800,
+      "duration": 117,
+      "pic": "http://i2.hdslb.com/bfs/archive/55998bdabbd052a0e682134dae8f9a8fa07f35c3.jpg",
+      "title": "⚡对 对 子 战 神 2026⚡",
+      "recorded_at": "2026-12-18T00:34:23.791Z"
+    },
     {
       "aid": 117767533502024,
       "bvid": "BV1r1C4zBEni",
