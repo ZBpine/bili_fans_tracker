@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/4438aab07b6f3c360d4c46e9f345ec987e93a1b7.jpg",
     "sign": "你如果能飞那就太好了，我会把你打下来做成晚餐/商务:675519014（同VX,备注）",
     "level": 6,
-    "archive_count": 250,
-    "like_num": 1501204,
+    "archive_count": 251,
+    "like_num": 1501521,
     "following": 714,
     "official_title": "优质游戏鉴赏家",
-    "updated": "2026-12-17T21:10:44.984Z"
+    "updated": "2026-12-18T06:30:50.366Z"
   },
   "records": [
     {
@@ -1538,9 +1538,23 @@
     {
       "time": "2026-12-18T00:34:23.791Z",
       "fans": 151188
+    },
+    {
+      "time": "2026-12-18T06:30:50.366Z",
+      "fans": 151194
     }
   ],
   "videos": [
+    {
+      "aid": 117794930689277,
+      "bvid": "BV15bmUzeE29",
+      "ctime": 1797408843,
+      "pubdate": 1797566400,
+      "duration": 304,
+      "pic": "http://i0.hdslb.com/bfs/archive/72f78d33bf31d6b20e6922eda5ab06d453bd0a34.jpg",
+      "title": "【MiniKGN】最懂分手的游戏厂商，我很怕!——《怪镇奇旅》试玩分享",
+      "recorded_at": "2026-12-18T06:30:50.366Z"
+    },
     {
       "aid": 117784377886201,
       "bvid": "BV1N4CRzxEEQ",

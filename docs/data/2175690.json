@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/5779df7e2182bba5160fd813e4cba02b8e13e9d4.jpg",
     "sign": "「以电影的方式探索AIGC世界～」合作 vx : ciaociao23333（非本人）",
     "level": 6,
-    "archive_count": 239,
-    "like_num": 19364282,
+    "archive_count": 240,
+    "like_num": 19372174,
     "following": 1506,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-17T02:20:27.823Z"
+    "updated": "2026-12-18T06:30:50.366Z"
   },
   "records": [
     {
@@ -1442,9 +1442,23 @@
     {
       "time": "2026-12-18T00:34:23.791Z",
       "fans": 1213673
+    },
+    {
+      "time": "2026-12-18T06:30:50.366Z",
+      "fans": 1213752
     }
   ],
   "videos": [
+    {
+      "aid": 117801708691168,
+      "bvid": "BV1Y3mfzdEBx",
+      "ctime": 1797512057,
+      "pubdate": 1797512219,
+      "duration": 281,
+      "pic": "http://i0.hdslb.com/bfs/archive/2191d158c290a1b9ec4ef16f428234e42ffd399f.jpg",
+      "title": "🐧根本就没有这种嘉豪🐧",
+      "recorded_at": "2026-12-18T06:30:50.366Z"
+    },
     {
       "aid": 117727469572572,
       "bvid": "BV1KykszBEoc",
