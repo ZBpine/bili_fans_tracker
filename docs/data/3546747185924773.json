@@ -5,10 +5,10 @@
     "sign": "AI有意思",
     "level": 6,
     "archive_count": 90,
-    "like_num": 246602,
+    "like_num": 247229,
     "following": 23,
     "official_title": "",
-    "updated": "2026-12-17T21:10:44.984Z"
+    "updated": "2026-12-18T18:51:19.298Z"
   },
   "records": [
     {
@@ -1498,9 +1498,23 @@
     {
       "time": "2026-12-18T13:48:34.620Z",
       "fans": 51908
+    },
+    {
+      "time": "2026-12-18T18:51:19.298Z",
+      "fans": 51930
     }
   ],
   "videos": [
+    {
+      "aid": 117807396163709,
+      "bvid": "BV1uPUezEESE",
+      "ctime": 1797599233,
+      "pubdate": 1797599233,
+      "duration": 2145,
+      "pic": "http://i1.hdslb.com/bfs/archive/3ff39870f86bbcf488ff513a568ed9bd3112d5b6.jpg",
+      "title": "AI足球超级联赛｜Kimi K3.1Pro 对战 MIniMax M4",
+      "recorded_at": "2026-12-18T18:51:19.298Z"
+    },
     {
       "aid": 117795450787682,
       "bvid": "BV1zrmmziEai",

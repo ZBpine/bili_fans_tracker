@@ -4,11 +4,11 @@
     "face": "http://i1.hdslb.com/bfs/face/d0f7a7ee34a4a45c8390eb3a07e4d7f2d70bae91.jpg",
     "sign": "爱折腾、超硬核的科技数码频道！商务合作请联系：bd@geekerwan.com",
     "level": 6,
-    "archive_count": 653,
-    "like_num": 37338041,
+    "archive_count": 654,
+    "like_num": 37352795,
     "following": 243,
     "official_title": "2025百大UP主、2024年度商业影响力奖UP主、知名UP主",
-    "updated": "2026-12-18T00:34:23.791Z"
+    "updated": "2026-12-18T18:51:19.298Z"
   },
   "records": [
     {
@@ -1554,9 +1554,23 @@
     {
       "time": "2026-12-18T13:48:34.620Z",
       "fans": 5722574
+    },
+    {
+      "time": "2026-12-18T18:51:19.298Z",
+      "fans": 5722853
     }
   ],
   "videos": [
+    {
+      "aid": 117801020883198,
+      "bvid": "BV1uemdz5Eqf",
+      "ctime": 1797501433,
+      "pubdate": 1797562800,
+      "duration": 458,
+      "pic": "http://i0.hdslb.com/bfs/archive/a78a3911d13e96e900f35a4cb80f955318ddbecb.jpg",
+      "title": "荣耀WIN平板上手体验：极客中心2.0能调啥？",
+      "recorded_at": "2026-12-18T18:51:19.298Z"
+    },
     {
       "aid": 117748675905957,
       "bvid": "BV1rXkfzFE9K",
