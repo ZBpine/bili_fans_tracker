@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/1c56737dfc0deffffc31c78e0cefb0c3ecf7e000.jpg",
     "sign": "热河省蛮子，刘亦菲粉丝。商务合作微信：MQZ998888",
     "level": 6,
-    "archive_count": 1068,
-    "like_num": 43585221,
+    "archive_count": 1069,
+    "like_num": 43587940,
     "following": 180,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-18T00:34:23.791Z"
+    "updated": "2026-12-18T13:48:34.620Z"
   },
   "records": [
     {
@@ -5178,9 +5178,23 @@
     {
       "time": "2026-12-18T06:30:50.366Z",
       "fans": 2203280
+    },
+    {
+      "time": "2026-12-18T13:48:34.620Z",
+      "fans": 2203478
     }
   ],
   "videos": [
+    {
+      "aid": 117807446497408,
+      "bvid": "BV1MNUezmEbA",
+      "ctime": 1797599866,
+      "pubdate": 1797600544,
+      "duration": 1403,
+      "pic": "http://i2.hdslb.com/bfs/archive/6863e3b035a71741947f0d6867965b28913f75c5.jpg",
+      "title": "【睡前消息1145】消费税小改革 白俄罗斯大问题",
+      "recorded_at": "2026-12-18T13:48:34.620Z"
+    },
     {
       "aid": 117790082079427,
       "bvid": "BV1drUKzEE8h",

@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/4e5d0a51273fe3f8fabc700b6a71bb8a38c9e21e.jpg",
     "sign": "工作邮箱：xfluoxiang@hotmail.com",
     "level": 6,
-    "archive_count": 514,
-    "like_num": 101596112,
+    "archive_count": 515,
+    "like_num": 101615082,
     "following": 19,
     "official_title": "2025百大UP主、中国政法大学教授、2020年度最高人气UP主",
-    "updated": "2026-12-17T21:10:44.984Z"
+    "updated": "2026-12-18T13:48:34.620Z"
   },
   "records": [
     {
@@ -1446,9 +1446,23 @@
     {
       "time": "2026-12-18T06:30:50.366Z",
       "fans": 32199196
+    },
+    {
+      "time": "2026-12-18T13:48:34.620Z",
+      "fans": 32199390
     }
   ],
   "videos": [
+    {
+      "aid": 117798571348207,
+      "bvid": "BV1ZLm9zmEF9",
+      "ctime": 1797463884,
+      "pubdate": 1797562800,
+      "duration": 351,
+      "pic": "http://i0.hdslb.com/bfs/archive/77bbcf74d9d3303c62f777bd48207face9639f68.jpg",
+      "title": "【罗翔】员工入职先验孕？公司有权提这个要求吗",
+      "recorded_at": "2026-12-18T13:48:34.620Z"
+    },
     {
       "aid": 117758339586151,
       "bvid": "BV192CrzPEoK",

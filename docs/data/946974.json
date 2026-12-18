@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/c1733474892caa45952b2c09a89323157df7129a.jpg",
     "sign": "无限进步！｜商务合作请联系邮箱：bd@ysjf.com（邮件中麻烦备注公司、咨询内容）｜店铺名：影视飓风",
     "level": 6,
-    "archive_count": 960,
-    "like_num": 134815990,
+    "archive_count": 961,
+    "like_num": 134862986,
     "following": 688,
     "official_title": "2025百大UP主、2023年度最高人气奖UP主、课堂优质讲师",
-    "updated": "2026-12-17T21:10:44.984Z"
+    "updated": "2026-12-18T13:48:34.620Z"
   },
   "records": [
     {
@@ -1550,9 +1550,23 @@
     {
       "time": "2026-12-18T06:30:50.366Z",
       "fans": 19327804
+    },
+    {
+      "time": "2026-12-18T13:48:34.620Z",
+      "fans": 19330007
     }
   ],
   "videos": [
+    {
+      "aid": 117805785552859,
+      "bvid": "BV1Y5UYzQErF",
+      "ctime": 1797574028,
+      "pubdate": 1797584400,
+      "duration": 764,
+      "pic": "http://i0.hdslb.com/bfs/archive/f3c385bf5485d2d6022b68f7f9cf30ab1fbfd7d5.jpg",
+      "title": "2026年的3D打印，进化成什么样了？",
+      "recorded_at": "2026-12-18T13:48:34.620Z"
+    },
     {
       "aid": 117755219090033,
       "bvid": "BV1BUCiztE9z",
