@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/01fc599bc87d7dc20ac09bb941dfd100a63bc28b.jpg",
     "sign": "资讯连连看，消灭信息差。商务合作请+wx：MQZ998888",
     "level": 6,
-    "archive_count": 641,
-    "like_num": 9417058,
+    "archive_count": 642,
+    "like_num": 9421021,
     "following": 43,
     "official_title": "",
-    "updated": "2026-12-18T18:51:19.298Z"
+    "updated": "2026-12-19T14:05:20.766Z"
   },
   "records": [
     {
@@ -1562,9 +1562,23 @@
     {
       "time": "2026-12-19T07:50:07.034Z",
       "fans": 738631
+    },
+    {
+      "time": "2026-12-19T14:05:20.766Z",
+      "fans": 738637
     }
   ],
   "videos": [
+    {
+      "aid": 117812882310894,
+      "bvid": "BV1NvU5zxE6i",
+      "ctime": 1797682342,
+      "pubdate": 1797682616,
+      "duration": 1009,
+      "pic": "http://i0.hdslb.com/bfs/archive/ae071472c0536dee6dc9faaa236333f1e037a55e.jpg",
+      "title": "【参考信息第688期】尊界召回所有车型；美国起诉中美AI",
+      "recorded_at": "2026-12-19T14:05:20.766Z"
+    },
     {
       "aid": 117801826126113,
       "bvid": "BV1SimZzSEVs",

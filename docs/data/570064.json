@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/645f6e958a0b6bf8d34a1ae396302cf112dd1a3c.jpg",
     "sign": "分配公平 文化包容 社会平等 舆论开放，这就是社会主义",
     "level": 6,
-    "archive_count": 403,
-    "like_num": 23792941,
+    "archive_count": 404,
+    "like_num": 23814679,
     "following": 662,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-18T18:51:19.298Z"
+    "updated": "2026-12-19T14:05:20.766Z"
   },
   "records": [
     {
@@ -1466,9 +1466,23 @@
     {
       "time": "2026-12-19T07:50:07.034Z",
       "fans": 2147145
+    },
+    {
+      "time": "2026-12-19T14:05:20.766Z",
+      "fans": 2147298
     }
   ],
   "videos": [
+    {
+      "aid": 117772466067571,
+      "bvid": "BV1U7yPzpEkw",
+      "ctime": 1797065811,
+      "pubdate": 1797673200,
+      "duration": 1242,
+      "pic": "http://i2.hdslb.com/bfs/archive/bb1de1610c2cbcec9c0c1fd51b60f03bb1a44f2a.jpg",
+      "title": "枪击现场配二手炸鸡：在菲律宾贫民窟挑战交朋友？",
+      "recorded_at": "2026-12-19T14:05:20.766Z"
+    },
     {
       "aid": 117796172207877,
       "bvid": "BV1HpmDzjEM4",

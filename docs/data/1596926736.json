@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/67224b5fa1961bc9cb9d54f6e5896ff7e614379c.jpg",
     "sign": "专注于被忽略的视角，被遗忘的历史。合作请联系wx：MejorHector",
     "level": 6,
-    "archive_count": 187,
-    "like_num": 4150021,
-    "following": 231,
+    "archive_count": 188,
+    "like_num": 4155381,
+    "following": 232,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-18T06:30:50.366Z"
+    "updated": "2026-12-19T14:05:20.766Z"
   },
   "records": [
     {
@@ -1570,9 +1570,23 @@
     {
       "time": "2026-12-19T07:50:07.034Z",
       "fans": 1011345
+    },
+    {
+      "time": "2026-12-19T14:05:20.766Z",
+      "fans": 1011354
     }
   ],
   "videos": [
+    {
+      "aid": 117811372360073,
+      "bvid": "BV1sRUVzXEvp",
+      "ctime": 1797659710,
+      "pubdate": 1797674400,
+      "duration": 1367,
+      "pic": "http://i0.hdslb.com/bfs/archive/215d34fe9bfc31f5e409ed1e3b7628f519d0f1aa.jpg",
+      "title": "【伯爵】罗马梦魇，大英克星，欧盟图腾？一期讲清欧洲凯尔特人历史",
+      "recorded_at": "2026-12-19T14:05:20.766Z"
+    },
     {
       "aid": 117733173823824,
       "bvid": "BV1HskYzWErU",
