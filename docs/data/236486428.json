@@ -1490,9 +1490,23 @@
     {
       "time": "2026-12-19T02:05:02.191Z",
       "fans": 105015
+    },
+    {
+      "time": "2026-12-19T07:50:07.034Z",
+      "fans": 105037
     }
   ],
   "videos": [
+    {
+      "aid": 117807295497591,
+      "bvid": "BV1GRUYzsErb",
+      "ctime": 1797597679,
+      "pubdate": 1797645600,
+      "duration": 905,
+      "pic": "http://i0.hdslb.com/bfs/archive/3e4a77c34658dbee901b8fd022caa767e3ec5ee6.jpg",
+      "title": "为啥战双能7年长青？PPT老登二游，凭啥让人频繁回坑？——深度拆解战斗玩法&群像剧情，凭啥成为《战双帕弥什》的护城河~",
+      "recorded_at": "2026-12-19T07:50:07.034Z"
+    },
     {
       "aid": 117771459363176,
       "bvid": "BV1EYywzeEho",
