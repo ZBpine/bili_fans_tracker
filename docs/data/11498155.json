@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/c899aa91fad96d1b3a49dd0a7e09da0c6ce23f30.jpg",
     "sign": "就随便扯扯吧 商务v：ansenyao3",
     "level": 6,
-    "archive_count": 331,
-    "like_num": 16955518,
+    "archive_count": 332,
+    "like_num": 16983541,
     "following": 62,
     "official_title": "科普UP主 安森垚",
-    "updated": "2026-12-19T14:05:20.766Z"
+    "updated": "2026-12-20T18:19:34.055Z"
   },
   "records": [
     {
@@ -1594,9 +1594,23 @@
     {
       "time": "2026-12-20T13:15:06.506Z",
       "fans": 1868313
+    },
+    {
+      "time": "2026-12-20T18:19:34.055Z",
+      "fans": 1868655
     }
   ],
   "videos": [
+    {
+      "aid": 117815013020087,
+      "bvid": "BV1hXU7z6Eb9",
+      "ctime": 1797714940,
+      "pubdate": 1797732720,
+      "duration": 347,
+      "pic": "http://i1.hdslb.com/bfs/archive/12997de7fd87ef69b2d4e0dc9c6fe2c389c628d0.jpg",
+      "title": "nigger到底是怎么来的？",
+      "recorded_at": "2026-12-20T18:19:34.055Z"
+    },
     {
       "aid": 117754128505637,
       "bvid": "BV1MKCvzMEBb",

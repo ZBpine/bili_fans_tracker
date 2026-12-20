@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/80511fa44f3145485b35c1549de14bde991c64e0.jpg",
     "sign": " 商微：mmjzy321 妖喵转转转5万粉露脸\n关注喵喵小号  妖喵转转转",
     "level": 6,
-    "archive_count": 212,
-    "like_num": 9980545,
+    "archive_count": 213,
+    "like_num": 9985386,
     "following": 929,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-19T18:21:41.045Z"
+    "updated": "2026-12-20T18:19:34.055Z"
   },
   "records": [
     {
@@ -1490,9 +1490,23 @@
     {
       "time": "2026-12-20T13:15:06.506Z",
       "fans": 903123
+    },
+    {
+      "time": "2026-12-20T18:19:34.055Z",
+      "fans": 903283
     }
   ],
   "videos": [
+    {
+      "aid": 117818871848736,
+      "bvid": "BV1GWUxzYEKa",
+      "ctime": 1797773627,
+      "pubdate": 1797773940,
+      "duration": 454,
+      "pic": "http://i0.hdslb.com/bfs/archive/19f4f99e39ae87358d0772eb12590414da85292e.jpg",
+      "title": "炸裂新闻：12月人类抽象行为大赏（上）",
+      "recorded_at": "2026-12-20T18:19:34.055Z"
+    },
     {
       "aid": 117783924840276,
       "bvid": "BV1cQCQzrE2x",

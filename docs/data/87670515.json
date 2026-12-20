@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/97df512c31b322245934bfbd23613510d2203d11.jpg",
     "sign": "户外徒步、登山、骑行、越野、洞潜故事！",
     "level": 6,
-    "archive_count": 497,
-    "like_num": 13353966,
+    "archive_count": 498,
+    "like_num": 13404895,
     "following": 53,
     "official_title": "神秘园官方账号",
-    "updated": "2026-12-19T14:05:20.766Z"
+    "updated": "2026-12-20T18:19:34.055Z"
   },
   "records": [
     {
@@ -1154,9 +1154,23 @@
     {
       "time": "2026-12-20T13:15:06.506Z",
       "fans": 3003647
+    },
+    {
+      "time": "2026-12-20T18:19:34.055Z",
+      "fans": 3005375
     }
   ],
   "videos": [
+    {
+      "aid": 117817026281844,
+      "bvid": "BV1q2UHzcETD",
+      "ctime": 1797745652,
+      "pubdate": 1797760800,
+      "duration": 688,
+      "pic": "http://i2.hdslb.com/bfs/archive/f8030c7c26addd6b562cd3defb6f0273684349f8.jpg",
+      "title": "执意独自登顶结果酿成悲剧，926川西贡嘎金银山登山事故",
+      "recorded_at": "2026-12-20T18:19:34.055Z"
+    },
     {
       "aid": 117773824951551,
       "bvid": "BV1X8yNzAEhP",
