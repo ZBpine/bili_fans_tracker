@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/4e5d0a51273fe3f8fabc700b6a71bb8a38c9e21e.jpg",
     "sign": "工作邮箱：xfluoxiang@hotmail.com",
     "level": 6,
-    "archive_count": 515,
-    "like_num": 101639800,
+    "archive_count": 516,
+    "like_num": 101656212,
     "following": 19,
     "official_title": "2025百大UP主、中国政法大学教授、2020年度最高人气UP主",
-    "updated": "2026-12-19T14:05:20.766Z"
+    "updated": "2026-12-20T13:15:06.506Z"
   },
   "records": [
     {
@@ -1486,9 +1486,23 @@
     {
       "time": "2026-12-20T06:13:53.003Z",
       "fans": 32201122
+    },
+    {
+      "time": "2026-12-20T13:15:06.506Z",
+      "fans": 32200806
     }
   ],
   "videos": [
+    {
+      "aid": 117817831659494,
+      "bvid": "BV1fUUWzqE33",
+      "ctime": 1797757708,
+      "pubdate": 1797760800,
+      "duration": 2944,
+      "pic": "http://i0.hdslb.com/bfs/archive/a68767d8796f70648f1ebc241cc3cac06ee9a576.jpg",
+      "title": "当AI拓展人的能力，什么定义人的价值？",
+      "recorded_at": "2026-12-20T13:15:06.506Z"
+    },
     {
       "aid": 117798571348207,
       "bvid": "BV1ZLm9zmEF9",
