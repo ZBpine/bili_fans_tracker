@@ -1146,9 +1146,23 @@
     {
       "time": "2026-12-20T00:53:53.771Z",
       "fans": 7014036
+    },
+    {
+      "time": "2026-12-20T06:13:53.003Z",
+      "fans": 7015394
     }
   ],
   "videos": [
+    {
+      "aid": 117814174160941,
+      "bvid": "BV1dAUJzQEUs",
+      "ctime": 1797701677,
+      "pubdate": 1797735600,
+      "duration": 1261,
+      "pic": "http://i2.hdslb.com/bfs/archive/e26de7efd9e8937f4db64ee3442263045fed0337.jpg",
+      "title": "我们拍到了蓝鲸！",
+      "recorded_at": "2026-12-20T06:13:53.003Z"
+    },
     {
       "aid": 117766728192286,
       "bvid": "BV1rCCszwEzx",

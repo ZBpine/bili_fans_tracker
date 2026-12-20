@@ -1586,9 +1586,23 @@
     {
       "time": "2026-12-20T00:53:53.771Z",
       "fans": 2373342
+    },
+    {
+      "time": "2026-12-20T06:13:53.003Z",
+      "fans": 2373654
     }
   ],
   "videos": [
+    {
+      "aid": 117799762527107,
+      "bvid": "BV1bGmRzzE49",
+      "ctime": 1797482683,
+      "pubdate": 1797741000,
+      "duration": 363,
+      "pic": "http://i1.hdslb.com/bfs/archive/5cd0d4639ba230d77e9edca7649276447e2e21d9.jpg",
+      "title": "AI进军生物学，已经学会造假，说明其已具备博士水平！",
+      "recorded_at": "2026-12-20T06:13:53.003Z"
+    },
     {
       "aid": 117782280667965,
       "bvid": "BV1JGCQzMEeF",
