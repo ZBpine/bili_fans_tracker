@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/f96a270046e9bf15dd3dc4e83a35ca7813b0fc3a.jpg",
     "sign": "",
     "level": 6,
-    "archive_count": 184,
-    "like_num": 2255596,
-    "following": 354,
+    "archive_count": 185,
+    "like_num": 2260693,
+    "following": 356,
     "official_title": "",
-    "updated": "2026-12-18T06:30:50.366Z"
+    "updated": "2026-12-21T08:48:49.155Z"
   },
   "records": [
     {
@@ -1502,9 +1502,23 @@
     {
       "time": "2026-12-21T02:00:16.800Z",
       "fans": 437232
+    },
+    {
+      "time": "2026-12-21T08:48:49.155Z",
+      "fans": 437324
     }
   ],
   "videos": [
+    {
+      "aid": 117817093460104,
+      "bvid": "BV1c6UHzKEic",
+      "ctime": 1797751719,
+      "pubdate": 1797757200,
+      "duration": 356,
+      "pic": "http://i1.hdslb.com/bfs/archive/345e6b04f89191ad9768fb9580f4f7f8b34ae652.jpg",
+      "title": "中国很可能是最好的国家",
+      "recorded_at": "2026-12-21T08:48:49.155Z"
+    },
     {
       "aid": 1056474027,
       "bvid": "BV1en4y1f7gF",
