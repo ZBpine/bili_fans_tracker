@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/cc5032160bebc5ab639182dc3c61b40c5affa857.jpg",
     "sign": "商务请加v：wanshito99\n文案在公公呺",
     "level": 6,
-    "archive_count": 61,
-    "like_num": 1889808,
+    "archive_count": 62,
+    "like_num": 1893384,
     "following": 1101,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-20T18:19:34.055Z"
+    "updated": "2026-12-21T18:53:41.491Z"
   },
   "records": [
     {
@@ -1982,9 +1982,23 @@
     {
       "time": "2026-12-21T08:48:49.155Z",
       "fans": 370205
+    },
+    {
+      "time": "2026-12-21T18:53:41.491Z",
+      "fans": 370307
     }
   ],
   "videos": [
+    {
+      "aid": 117823099635447,
+      "bvid": "BV1uUUfzsEGY",
+      "ctime": 1797838807,
+      "pubdate": 1797847200,
+      "duration": 1111,
+      "pic": "http://i2.hdslb.com/bfs/archive/c3c9fa41dd3a55e805014cbc6f84b72c5083ba95.jpg",
+      "title": "经济危机什么时候爆发？",
+      "recorded_at": "2026-12-21T18:53:41.491Z"
+    },
     {
       "aid": 117721379506721,
       "bvid": "BV11ekrzJE3P",
