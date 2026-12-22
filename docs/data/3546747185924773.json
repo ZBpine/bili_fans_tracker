@@ -1570,9 +1570,23 @@
     {
       "time": "2026-12-22T16:41:55.829Z",
       "fans": 52246
+    },
+    {
+      "time": "2026-12-22T21:55:36.242Z",
+      "fans": 52280
     }
   ],
   "videos": [
+    {
+      "aid": 117829038841470,
+      "bvid": "BV1vAU6zVEb2",
+      "ctime": 1797928714,
+      "pubdate": 1797928714,
+      "duration": 337,
+      "pic": "http://i0.hdslb.com/bfs/archive/27e2084709d33f2c4cb9a9e9f30e6bc8d3b9f03a.jpg",
+      "title": "Opus 5.6 与 Gemini Helium 挑战第一代屎山",
+      "recorded_at": "2026-12-22T21:55:36.242Z"
+    },
     {
       "aid": 117807396163709,
       "bvid": "BV1uPUezEESE",

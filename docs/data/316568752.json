@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/1c56737dfc0deffffc31c78e0cefb0c3ecf7e000.jpg",
     "sign": "热河省蛮子，刘亦菲粉丝。商务合作微信：MQZ998888",
     "level": 6,
-    "archive_count": 1070,
-    "like_num": 43634059,
+    "archive_count": 1071,
+    "like_num": 43665769,
     "following": 180,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-22T08:49:08.755Z"
+    "updated": "2026-12-22T21:55:36.242Z"
   },
   "records": [
     {
@@ -5254,9 +5254,23 @@
     {
       "time": "2026-12-22T16:41:55.829Z",
       "fans": 2204751
+    },
+    {
+      "time": "2026-12-22T21:55:36.242Z",
+      "fans": 2204910
     }
   ],
   "videos": [
+    {
+      "aid": 117829441427860,
+      "bvid": "BV12TUCzTEcf",
+      "ctime": 1797935337,
+      "pubdate": 1797935337,
+      "duration": 1007,
+      "pic": "http://i0.hdslb.com/bfs/archive/abdc93ea54bdc8914bf6bc6f8afff76f7e32a6bb.jpg",
+      "title": "【睡前消息1147】不用逼你认错  只要让我发财",
+      "recorded_at": "2026-12-22T21:55:36.242Z"
+    },
     {
       "aid": 117824055941067,
       "bvid": "BV1KwSwzWEcK",

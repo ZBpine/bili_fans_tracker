@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/d64642c27da984831f3511c828fc3858ca441709.jpg",
     "sign": "专治不明白，合作：dibingfa2020",
     "level": 6,
-    "archive_count": 97,
-    "like_num": 1176393,
-    "following": 174,
+    "archive_count": 98,
+    "like_num": 1182151,
+    "following": 175,
     "official_title": "bilibili 知名科普UP主",
-    "updated": "2026-12-22T01:21:49.315Z"
+    "updated": "2026-12-22T21:55:36.242Z"
   },
   "records": [
     {
@@ -1522,9 +1522,23 @@
     {
       "time": "2026-12-22T16:41:55.829Z",
       "fans": 480772
+    },
+    {
+      "time": "2026-12-22T21:55:36.242Z",
+      "fans": 480939
     }
   ],
   "videos": [
+    {
+      "aid": 117829978293155,
+      "bvid": "BV1u7UkzrEeg",
+      "ctime": 1797943048,
+      "pubdate": 1797943048,
+      "duration": 345,
+      "pic": "http://i0.hdslb.com/bfs/archive/c631599cfa5e28ff22c1b22c2cfac6766872f2cf.jpg",
+      "title": "【闪客】GPT-Ada 信息背面，来看通用大语言模型渗透的趋势",
+      "recorded_at": "2026-12-22T21:55:36.242Z"
+    },
     {
       "aid": 117825297516071,
       "bvid": "BV19KSAzzEKY",
