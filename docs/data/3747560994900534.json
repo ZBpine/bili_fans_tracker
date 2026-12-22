@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/fa1f9b2694463ce0be1c522b0124ae9588250c5e.jpg",
     "sign": "新人up 求关注qwq",
     "level": 6,
-    "archive_count": 28,
-    "like_num": 407461,
+    "archive_count": 29,
+    "like_num": 415721,
     "following": 18,
     "official_title": "",
-    "updated": "2026-12-21T08:48:49.155Z"
+    "updated": "2026-12-22T01:21:49.315Z"
   },
   "records": [
     {
@@ -434,9 +434,23 @@
     {
       "time": "2026-12-21T18:53:41.491Z",
       "fans": 96885
+    },
+    {
+      "time": "2026-12-22T01:21:49.315Z",
+      "fans": 97013
     }
   ],
   "videos": [
+    {
+      "aid": 117824525697471,
+      "bvid": "BV1xESczXENK",
+      "ctime": 1797860533,
+      "pubdate": 1797860533,
+      "duration": 3696,
+      "pic": "http://i2.hdslb.com/bfs/archive/0c8e87003efbdd75a8450cf08590c568dcc5a23d.jpg",
+      "title": "我找了7个国家的14个ai来参加一场武林大会！挑战魔王6.3astra｜AI算法对抗大赛第15集 武林大会",
+      "recorded_at": "2026-12-22T01:21:49.315Z"
+    },
     {
       "aid": 117777851482513,
       "bvid": "BV13jC1z3Efb",
