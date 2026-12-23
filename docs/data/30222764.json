@@ -1526,9 +1526,23 @@
     {
       "time": "2026-12-22T21:55:36.242Z",
       "fans": 2156968
+    },
+    {
+      "time": "2026-12-23T02:15:35.752Z",
+      "fans": 2157005
     }
   ],
   "videos": [
+    {
+      "aid": 117829693085870,
+      "bvid": "BV1FqUkzZEi6",
+      "ctime": 1797938606,
+      "pubdate": 1797939927,
+      "duration": 107,
+      "pic": "http://i1.hdslb.com/bfs/archive/6718f1f6773233ee6583c62bd51de68a9942e81c.jpg",
+      "title": "⚡冤 种 同 事⚡",
+      "recorded_at": "2026-12-23T02:15:35.752Z"
+    },
     {
       "aid": 117796675590126,
       "bvid": "BV1K8mSzXEfy",
