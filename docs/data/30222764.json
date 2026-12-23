@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/8991695154e980e8986b35a78e44bf52c8173b06.jpg",
     "sign": "商务合作vx：LowenAt｜生活给我开了很多玩笑，但我都绷住了。",
     "level": 6,
-    "archive_count": 128,
-    "like_num": 30764392,
+    "archive_count": 130,
+    "like_num": 30790642,
     "following": 520,
     "official_title": "",
-    "updated": "2026-12-21T18:53:41.491Z"
+    "updated": "2026-12-23T17:13:33.040Z"
   },
   "records": [
     {
@@ -1534,9 +1534,23 @@
     {
       "time": "2026-12-23T09:52:50.258Z",
       "fans": 2157114
+    },
+    {
+      "time": "2026-12-23T17:13:33.040Z",
+      "fans": 2157253
     }
   ],
   "videos": [
+    {
+      "aid": 117835732885364,
+      "bvid": "BV1uzUXzTEcx",
+      "ctime": 1798031437,
+      "pubdate": 1798031852,
+      "duration": 172,
+      "pic": "http://i2.hdslb.com/bfs/archive/be530474ac49140afbfc97c8d5352cc84da40774.jpg",
+      "title": "年度鬼畜热梗拍摄现场珍贵录像",
+      "recorded_at": "2026-12-23T17:13:33.040Z"
+    },
     {
       "aid": 117829693085870,
       "bvid": "BV1FqUkzZEi6",
