@@ -1578,9 +1578,23 @@
     {
       "time": "2026-12-23T02:15:35.752Z",
       "fans": 52301
+    },
+    {
+      "time": "2026-12-23T09:52:50.258Z",
+      "fans": 52371
     }
   ],
   "videos": [
+    {
+      "aid": 117834139048422,
+      "bvid": "BV1NBUUzHE9u",
+      "ctime": 1798006545,
+      "pubdate": 1798006545,
+      "duration": 287,
+      "pic": "http://i1.hdslb.com/bfs/archive/0bafaf390b020a666f4d050965c77416b906f8c6.jpg",
+      "title": "Kimi3.2Flash挑战祖传BUG",
+      "recorded_at": "2026-12-23T09:52:50.258Z"
+    },
     {
       "aid": 117829038841470,
       "bvid": "BV1vAU6zVEb2",

@@ -1634,9 +1634,23 @@
     {
       "time": "2026-12-23T02:15:35.752Z",
       "fans": 2376705
+    },
+    {
+      "time": "2026-12-23T09:52:50.258Z",
+      "fans": 2377277
     }
   ],
   "videos": [
+    {
+      "aid": 117817009504537,
+      "bvid": "BV1zrUHzeE7M",
+      "ctime": 1797745278,
+      "pubdate": 1798003800,
+      "duration": 341,
+      "pic": "http://i2.hdslb.com/bfs/archive/1311e5678c2d2faca43fa9f33f84f7ea899d4748.jpg",
+      "title": "复旦 Nature 论文：将电池大幅延寿！作者自爆：组内没人见过，也无法复现！",
+      "recorded_at": "2026-12-23T09:52:50.258Z"
+    },
     {
       "aid": 117799762527107,
       "bvid": "BV1bGmRzzE49",

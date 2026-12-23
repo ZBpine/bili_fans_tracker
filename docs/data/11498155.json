@@ -1634,9 +1634,23 @@
     {
       "time": "2026-12-23T02:15:35.752Z",
       "fans": 1870823
+    },
+    {
+      "time": "2026-12-23T09:52:50.258Z",
+      "fans": 1870750
     }
   ],
   "videos": [
+    {
+      "aid": 117823418470599,
+      "bvid": "BV1rxUfzgESb",
+      "ctime": 1797843418,
+      "pubdate": 1798002900,
+      "duration": 89,
+      "pic": "http://i1.hdslb.com/bfs/archive/af1e7cb782b95fd79d040f01fb7686a021c8d5de.jpg",
+      "title": "地形，是用兵之前必须回答的第一道题。",
+      "recorded_at": "2026-12-23T09:52:50.258Z"
+    },
     {
       "aid": 117815013020087,
       "bvid": "BV1hXU7z6Eb9",
