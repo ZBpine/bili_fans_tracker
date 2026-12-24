@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/01fc599bc87d7dc20ac09bb941dfd100a63bc28b.jpg",
     "sign": "资讯连连看，消灭信息差。商务合作请+wx：MQZ998888",
     "level": 6,
-    "archive_count": 643,
-    "like_num": 9441666,
+    "archive_count": 644,
+    "like_num": 9447449,
     "following": 43,
     "official_title": "",
-    "updated": "2026-12-24T03:13:22.466Z"
+    "updated": "2026-12-24T17:41:42.229Z"
   },
   "records": [
     {
@@ -1646,9 +1646,23 @@
     {
       "time": "2026-12-24T10:28:31.725Z",
       "fans": 738802
+    },
+    {
+      "time": "2026-12-24T17:41:42.229Z",
+      "fans": 738810
     }
   ],
   "videos": [
+    {
+      "aid": 117841034608938,
+      "bvid": "BV1TKSbziEs2",
+      "ctime": 1798111693,
+      "pubdate": 1798111693,
+      "duration": 1040,
+      "pic": "http://i0.hdslb.com/bfs/archive/faffff5c9e3862c0b728859b6f59c5e6c8ba38e4.jpg",
+      "title": "【参考信息第690期】一路造假、要钱不要命；警惕经济寒冬论",
+      "recorded_at": "2026-12-24T17:41:42.229Z"
+    },
     {
       "aid": 117824156599817,
       "bvid": "BV17eSczkEkG",

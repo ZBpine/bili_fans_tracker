@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/c48ae21d7e98c746d8219a215744a9ad5320d102.jpg",
     "sign": "总揽体育、独到见解！商务合作联系 V： 18818184418直播带货联系 V：632238459",
     "level": 6,
-    "archive_count": 6621,
-    "like_num": 19468440,
+    "archive_count": 6623,
+    "like_num": 19472903,
     "following": 224,
     "official_title": "2025百大UP主、2024直播年度人气奖UP主、直播高能主播",
-    "updated": "2026-12-24T03:13:22.466Z"
+    "updated": "2026-12-24T17:41:42.229Z"
   },
   "records": [
     {
@@ -802,9 +802,33 @@
     {
       "time": "2026-12-24T10:28:31.725Z",
       "fans": 1800817
+    },
+    {
+      "time": "2026-12-24T17:41:42.229Z",
+      "fans": 1800878
     }
   ],
   "videos": [
+    {
+      "aid": 117841722345331,
+      "bvid": "BV1keStz4EHv",
+      "ctime": 1798122264,
+      "pubdate": 1798122264,
+      "duration": 477,
+      "pic": "http://i2.hdslb.com/bfs/archive/3c4871d71dd3e15c60e7f4fe603a720ef11889c8.jpg",
+      "title": "【徐静雨】真实三国历史上，武将个人战力前三怎么排名！",
+      "recorded_at": "2026-12-24T17:41:42.229Z"
+    },
+    {
+      "aid": 117839222538593,
+      "bvid": "BV1jJSszgECd",
+      "ctime": 1798084115,
+      "pubdate": 1798084115,
+      "duration": 353,
+      "pic": "http://i0.hdslb.com/bfs/archive/0a70fc094b2e7dbea12fcb8054aeeac50982ae28.jpg",
+      "title": "【徐静雨】杜兰特解约后仍然穿Nike？希望复合之心略显卑微！",
+      "recorded_at": "2026-12-24T17:41:42.229Z"
+    },
     {
       "aid": 117836437523131,
       "bvid": "BV1WNUXz8EUK",

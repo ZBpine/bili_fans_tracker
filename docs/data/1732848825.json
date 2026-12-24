@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/8cfab8f2f7b04768d878d7ffa7ba51c562248e02.jpg",
     "sign": "大家的赛博研究生同学！分享科研进展，偶尔吃科研圈的瓜。商务号：gengtx2022",
     "level": 6,
-    "archive_count": 216,
-    "like_num": 23061781,
+    "archive_count": 217,
+    "like_num": 23111963,
     "following": 58,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-23T17:13:33.040Z"
+    "updated": "2026-12-24T17:41:42.229Z"
   },
   "records": [
     {
@@ -1654,9 +1654,23 @@
     {
       "time": "2026-12-24T10:28:31.725Z",
       "fans": 2380103
+    },
+    {
+      "time": "2026-12-24T17:41:42.229Z",
+      "fans": 2381033
     }
   ],
   "videos": [
+    {
+      "aid": 117824022447612,
+      "bvid": "BV1J3Swz7ESA",
+      "ctime": 1797853034,
+      "pubdate": 1798111800,
+      "duration": 127,
+      "pic": "http://i2.hdslb.com/bfs/archive/b93ca26f02ee077980be73b2182152aeb4d099d2.jpg",
+      "title": "复旦高教授财务问题，证据来自退学学生！",
+      "recorded_at": "2026-12-24T17:41:42.229Z"
+    },
     {
       "aid": 117817009504537,
       "bvid": "BV1zrUHzeE7M",

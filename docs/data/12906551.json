@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/25ca3b7639e6e5ecdb9078d5921efe462223a2a5.jpg",
     "sign": "正经社科频道！每周随机不定期直播~商务合作v：YEJUNXshi（辛苦备注来意，平台入驻勿扰）",
     "level": 6,
-    "archive_count": 57,
-    "like_num": 1778368,
+    "archive_count": 58,
+    "like_num": 1788190,
     "following": 840,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-23T17:13:33.040Z"
+    "updated": "2026-12-24T17:41:42.229Z"
   },
   "records": [
     {
@@ -4874,9 +4874,23 @@
     {
       "time": "2026-12-24T10:28:31.725Z",
       "fans": 290051
+    },
+    {
+      "time": "2026-12-24T17:41:42.229Z",
+      "fans": 290544
     }
   ],
   "videos": [
+    {
+      "aid": 117840245954760,
+      "bvid": "BV1sMS4zxEVx",
+      "ctime": 1798100113,
+      "pubdate": 1798104946,
+      "duration": 989,
+      "pic": "http://i2.hdslb.com/bfs/archive/d16bb60438703165bccac8885b26a8bae481f90b.jpg",
+      "title": "再见了，所有的做题时代【梗外之音24】",
+      "recorded_at": "2026-12-24T17:41:42.229Z"
+    },
     {
       "aid": 117765302132269,
       "bvid": "BV1ZTCszdEnm",
