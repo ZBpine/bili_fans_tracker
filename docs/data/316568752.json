@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/1c56737dfc0deffffc31c78e0cefb0c3ecf7e000.jpg",
     "sign": "热河省蛮子，刘亦菲粉丝。商务合作微信：MQZ998888",
     "level": 6,
-    "archive_count": 1071,
-    "like_num": 43696392,
+    "archive_count": 1072,
+    "like_num": 43707858,
     "following": 180,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-25T03:02:36.515Z"
+    "updated": "2026-12-25T17:41:32.962Z"
   },
   "records": [
     {
@@ -5298,9 +5298,23 @@
     {
       "time": "2026-12-25T10:22:35.914Z",
       "fans": 2206482
+    },
+    {
+      "time": "2026-12-25T17:41:32.962Z",
+      "fans": 2206560
     }
   ],
   "videos": [
+    {
+      "aid": 117846872954603,
+      "bvid": "BV1JUSuzNEqP",
+      "ctime": 1798201567,
+      "pubdate": 1798201874,
+      "duration": 2009,
+      "pic": "http://i1.hdslb.com/bfs/archive/d6c03a9f05f205dc998e44684973c287ff71d626.jpg",
+      "title": "【睡前消息1148】定做一个斯大林 解释俄乌战争",
+      "recorded_at": "2026-12-25T17:41:32.962Z"
+    },
     {
       "aid": 117829441427860,
       "bvid": "BV12TUCzTEcf",
