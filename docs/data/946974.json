@@ -1666,9 +1666,23 @@
     {
       "time": "2026-12-25T03:02:36.515Z",
       "fans": 19364213
+    },
+    {
+      "time": "2026-12-25T10:22:35.914Z",
+      "fans": 19366136
     }
   ],
   "videos": [
+    {
+      "aid": 117845749012376,
+      "bvid": "BV1knSMzvEic",
+      "ctime": 1798183577,
+      "pubdate": 1798189200,
+      "duration": 3877,
+      "pic": "http://i0.hdslb.com/bfs/archive/0e65bddf00c7cfac4b441f7b126741138f8387e6.jpg",
+      "title": "和Links徒步三天，拍出了影视飓风最长的一期",
+      "recorded_at": "2026-12-25T10:22:35.914Z"
+    },
     {
       "aid": 117834659141182,
       "bvid": "BV1ocUQzVEa3",
