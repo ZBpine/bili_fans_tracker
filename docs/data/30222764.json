@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/8991695154e980e8986b35a78e44bf52c8173b06.jpg",
     "sign": "商务合作vx：LowenAt｜生活给我开了很多玩笑，但我都绷住了。",
     "level": 6,
-    "archive_count": 130,
-    "like_num": 30848808,
+    "archive_count": 131,
+    "like_num": 30881799,
     "following": 520,
     "official_title": "",
-    "updated": "2026-12-25T17:41:32.962Z"
+    "updated": "2026-12-26T16:18:18.432Z"
   },
   "records": [
     {
@@ -1582,9 +1582,23 @@
     {
       "time": "2026-12-26T09:50:00.681Z",
       "fans": 2158375
+    },
+    {
+      "time": "2026-12-26T16:18:18.432Z",
+      "fans": 2158818
     }
   ],
   "videos": [
+    {
+      "aid": 117852157843252,
+      "bvid": "BV1BKSEzREU2",
+      "ctime": 1798281672,
+      "pubdate": 1798281936,
+      "duration": 230,
+      "pic": "http://i1.hdslb.com/bfs/archive/3b35f988c36a3187a1a0dd5b678fa9de209161e2.jpg",
+      "title": "⚡福尔摩斯教你成功⚡",
+      "recorded_at": "2026-12-26T16:18:18.432Z"
+    },
     {
       "aid": 117835732885364,
       "bvid": "BV1uzUXzTEcx",

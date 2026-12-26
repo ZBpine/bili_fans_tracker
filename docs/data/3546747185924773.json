@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/474e1e522b07e1ec0c10468e96e9bcacfb8609f4.jpg",
     "sign": "AI有意思",
     "level": 6,
-    "archive_count": 92,
-    "like_num": 254016,
+    "archive_count": 93,
+    "like_num": 254787,
     "following": 24,
     "official_title": "",
-    "updated": "2026-12-25T17:41:32.962Z"
+    "updated": "2026-12-26T16:18:18.432Z"
   },
   "records": [
     {
@@ -1630,9 +1630,23 @@
     {
       "time": "2026-12-26T09:50:00.681Z",
       "fans": 52717
+    },
+    {
+      "time": "2026-12-26T16:18:18.432Z",
+      "fans": 52733
     }
   ],
   "videos": [
+    {
+      "aid": 117852308773419,
+      "bvid": "BV1itS7zDERg",
+      "ctime": 1798284457,
+      "pubdate": 1798284457,
+      "duration": 1770,
+      "pic": "http://i1.hdslb.com/bfs/archive/233554abd8c97d36a39890221cd96f39ca706ca9.jpg",
+      "title": "AI足球超级联赛｜Step5 对战 DeepSeekFlash｜前场施压&防守反击",
+      "recorded_at": "2026-12-26T16:18:18.432Z"
+    },
     {
       "aid": 117834139048422,
       "bvid": "BV1NBUUzHE9u",

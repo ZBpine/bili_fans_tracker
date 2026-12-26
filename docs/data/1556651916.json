@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/01fc599bc87d7dc20ac09bb941dfd100a63bc28b.jpg",
     "sign": "资讯连连看，消灭信息差。商务合作请+wx：MQZ998888",
     "level": 6,
-    "archive_count": 644,
-    "like_num": 9452331,
+    "archive_count": 645,
+    "like_num": 9456998,
     "following": 43,
     "official_title": "",
-    "updated": "2026-12-26T02:56:59.222Z"
+    "updated": "2026-12-26T16:18:18.432Z"
   },
   "records": [
     {
@@ -1678,9 +1678,23 @@
     {
       "time": "2026-12-26T09:50:00.681Z",
       "fans": 738944
+    },
+    {
+      "time": "2026-12-26T16:18:18.432Z",
+      "fans": 738949
     }
   ],
   "videos": [
+    {
+      "aid": 117852308770731,
+      "bvid": "BV1vtS7zDExK",
+      "ctime": 1798283990,
+      "pubdate": 1798284270,
+      "duration": 1034,
+      "pic": "http://i2.hdslb.com/bfs/archive/e5f28eafe665ef77c1cc8c6b833578668b3d8a4e.jpg",
+      "title": "【参考信息第691期】A股下蹲蓄力；银行理财回撤",
+      "recorded_at": "2026-12-26T16:18:18.432Z"
+    },
     {
       "aid": 117841034608938,
       "bvid": "BV1TKSbziEs2",
