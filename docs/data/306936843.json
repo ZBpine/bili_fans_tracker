@@ -830,9 +830,33 @@
     {
       "time": "2026-12-26T02:56:59.222Z",
       "fans": 1801101
+    },
+    {
+      "time": "2026-12-26T09:50:00.681Z",
+      "fans": 1801084
     }
   ],
   "videos": [
+    {
+      "aid": 117851167918002,
+      "bvid": "BV1MnSjzqEBT",
+      "ctime": 1798266819,
+      "pubdate": 1798266819,
+      "duration": 344,
+      "pic": "http://i1.hdslb.com/bfs/archive/46d0b94f36036763abeacb879c8cfb078d2acb15.jpg",
+      "title": "【徐静雨】掘金交易后实力强劲，穆雷关键球抗衡住了库里的反击！",
+      "recorded_at": "2026-12-26T09:50:00.681Z"
+    },
+    {
+      "aid": 117849943180359,
+      "bvid": "BV1caS5zHEsj",
+      "ctime": 1798247789,
+      "pubdate": 1798247789,
+      "duration": 313,
+      "pic": "http://i1.hdslb.com/bfs/archive/9b7d3bc2140947498db762a3832be87df302c14c.jpg",
+      "title": "【徐静雨】NBA父子对决历史首次，老詹24+12带队血洗老东家！",
+      "recorded_at": "2026-12-26T09:50:00.681Z"
+    },
     {
       "aid": 117841722345331,
       "bvid": "BV1keStz4EHv",
