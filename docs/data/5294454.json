@@ -1694,9 +1694,23 @@
     {
       "time": "2026-12-26T20:50:02.631Z",
       "fans": 11611762
+    },
+    {
+      "time": "2026-12-27T00:40:47.747Z",
+      "fans": 11611963
     }
   ],
   "videos": [
+    {
+      "aid": 117851721634135,
+      "bvid": "BV1QiSLzqEJK",
+      "ctime": 1798274925,
+      "pubdate": 1798275765,
+      "duration": 782,
+      "pic": "http://i2.hdslb.com/bfs/archive/77fa3b47efc427945409018c880c74c748d72997.jpg",
+      "title": "不该让奶奶看b站的",
+      "recorded_at": "2026-12-27T00:40:47.747Z"
+    },
     {
       "aid": 117801557757956,
       "bvid": "BV1fcmfzYEoR",

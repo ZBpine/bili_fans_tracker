@@ -514,9 +514,23 @@
     {
       "time": "2026-12-26T20:50:02.631Z",
       "fans": 99995
+    },
+    {
+      "time": "2026-12-27T00:40:47.747Z",
+      "fans": 100019
     }
   ],
   "videos": [
+    {
+      "aid": 117846872949804,
+      "bvid": "BV1EUSuzNEEA",
+      "ctime": 1798200620,
+      "pubdate": 1798257600,
+      "duration": 2760,
+      "pic": "http://i0.hdslb.com/bfs/archive/8a8b4f4d98e8fb15003a8eef0ac5f227f734dd58.jpg",
+      "title": "【ai博弈】我让8个AI同桌玩身份局，谁在说谎？",
+      "recorded_at": "2026-12-27T00:40:47.747Z"
+    },
     {
       "aid": 117824525697471,
       "bvid": "BV1xESczXENK",
