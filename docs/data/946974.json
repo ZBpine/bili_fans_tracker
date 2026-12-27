@@ -1702,9 +1702,23 @@
     {
       "time": "2026-12-27T07:07:40.934Z",
       "fans": 19385017
+    },
+    {
+      "time": "2026-12-27T14:29:17.397Z",
+      "fans": 19389343
     }
   ],
   "videos": [
+    {
+      "aid": 117851906185801,
+      "bvid": "BV148SEzuEBj",
+      "ctime": 1798277521,
+      "pubdate": 1798344000,
+      "duration": 792,
+      "pic": "http://i0.hdslb.com/bfs/archive/997811188112daeddf56c39dab1b093da2dab621.jpg",
+      "title": "科学不存在了？和毕导一起找出AI视频！",
+      "recorded_at": "2026-12-27T14:29:17.397Z"
+    },
     {
       "aid": 117845749012376,
       "bvid": "BV1knSMzvEic",
