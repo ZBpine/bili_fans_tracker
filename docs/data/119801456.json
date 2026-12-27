@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/57550946b06a4a9c24a70a1b7159c25ad7bdf383.jpg",
     "sign": "一直踏入河流",
     "level": 6,
-    "archive_count": 489,
-    "like_num": 6245092,
+    "archive_count": 490,
+    "like_num": 6245749,
     "following": 4997,
     "official_title": "bilibili 知名UP主 、新星UP主",
-    "updated": "2026-12-26T20:50:02.631Z"
+    "updated": "2026-12-27T19:41:50.033Z"
   },
   "records": [
     {
@@ -430,9 +430,23 @@
     {
       "time": "2026-12-27T14:29:17.397Z",
       "fans": 1481784
+    },
+    {
+      "time": "2026-12-27T19:41:50.033Z",
+      "fans": 1481805
     }
   ],
   "videos": [
+    {
+      "aid": 117858902214566,
+      "bvid": "BV1tn2EzeEHT",
+      "ctime": 1798384980,
+      "pubdate": 1798384979,
+      "duration": 26969,
+      "pic": "http://i1.hdslb.com/bfs/archive/f72471d4cf59643a44b1e4a92b858a6952b6a89b.jpg",
+      "title": "【直播回放】用AI一周极限学习day3 2026年12月27日15点场",
+      "recorded_at": "2026-12-27T19:41:50.033Z"
+    },
     {
       "aid": 117851738409234,
       "bvid": "BV1DvSLzMEVX",

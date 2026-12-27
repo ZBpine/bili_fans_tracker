@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/f96a270046e9bf15dd3dc4e83a35ca7813b0fc3a.jpg",
     "sign": "只是一个普通人",
     "level": 6,
-    "archive_count": 187,
-    "like_num": 2271202,
-    "following": 355,
+    "archive_count": 190,
+    "like_num": 2274950,
+    "following": 354,
     "official_title": "",
-    "updated": "2026-12-24T17:41:42.229Z"
+    "updated": "2026-12-27T19:41:50.033Z"
   },
   "records": [
     {
@@ -1602,9 +1602,23 @@
     {
       "time": "2026-12-27T14:29:17.397Z",
       "fans": 437236
+    },
+    {
+      "time": "2026-12-27T19:41:50.033Z",
+      "fans": 437261
     }
   ],
   "videos": [
+    {
+      "aid": 117847409887091,
+      "bvid": "BV1wfSMzzEZS",
+      "ctime": 1798209644,
+      "pubdate": 1798209644,
+      "duration": 10422,
+      "pic": "http://i1.hdslb.com/bfs/archive/debbc361f10833458f7988c215aa8cba35be0bd2.jpg",
+      "title": "【直播回放】萌新玩EU5 2026年12月25日18点场",
+      "recorded_at": "2026-12-27T19:41:50.033Z"
+    },
     {
       "aid": 117835296741630,
       "bvid": "BV18YUDzYExT",

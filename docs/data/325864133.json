@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/d64642c27da984831f3511c828fc3858ca441709.jpg",
     "sign": "专治不明白，合作：dibingfa2020",
     "level": 6,
-    "archive_count": 98,
-    "like_num": 1191764,
+    "archive_count": 99,
+    "like_num": 1193720,
     "following": 176,
     "official_title": "bilibili 知名科普UP主",
-    "updated": "2026-12-26T20:50:02.631Z"
+    "updated": "2026-12-27T19:41:50.033Z"
   },
   "records": [
     {
@@ -1602,9 +1602,23 @@
     {
       "time": "2026-12-27T14:29:17.397Z",
       "fans": 484474
+    },
+    {
+      "time": "2026-12-27T19:41:50.033Z",
+      "fans": 484585
     }
   ],
   "videos": [
+    {
+      "aid": 117859153939108,
+      "bvid": "BV1wQ27zsEKt",
+      "ctime": 1798388501,
+      "pubdate": 1798388501,
+      "duration": 734,
+      "pic": "http://i0.hdslb.com/bfs/archive/2ee884f7cb9011781a81b79022925796ca9f4b6d.jpg",
+      "title": "【闪客】不知不觉做视频两年了！从愤怒到救赎，我的2026年度总结～",
+      "recorded_at": "2026-12-27T19:41:50.033Z"
+    },
     {
       "aid": 117829978293155,
       "bvid": "BV1u7UkzrEeg",
