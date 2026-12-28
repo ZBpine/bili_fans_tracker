@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/01fc599bc87d7dc20ac09bb941dfd100a63bc28b.jpg",
     "sign": "资讯连连看，消灭信息差。商务合作请+wx：MQZ998888",
     "level": 6,
-    "archive_count": 645,
-    "like_num": 9462564,
+    "archive_count": 646,
+    "like_num": 9468070,
     "following": 43,
     "official_title": "",
-    "updated": "2026-12-28T06:14:35.917Z"
+    "updated": "2026-12-28T17:42:34.957Z"
   },
   "records": [
     {
@@ -1710,9 +1710,23 @@
     {
       "time": "2026-12-28T06:14:35.917Z",
       "fans": 739046
+    },
+    {
+      "time": "2026-12-28T17:42:34.957Z",
+      "fans": 739031
     }
   ],
   "videos": [
+    {
+      "aid": 117863633387598,
+      "bvid": "BV1ZU2FzaETW",
+      "ctime": 1798456483,
+      "pubdate": 1798456483,
+      "duration": 1005,
+      "pic": "http://i1.hdslb.com/bfs/archive/b29d3c962266a4e41e31ae79798b978607dbb001.jpg",
+      "title": "【参考信息第692期】河南麦当劳风波；三批经济寒冬论",
+      "recorded_at": "2026-12-28T17:42:34.957Z"
+    },
     {
       "aid": 117852308770731,
       "bvid": "BV1vtS7zDExK",

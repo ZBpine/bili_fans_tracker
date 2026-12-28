@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/c48ae21d7e98c746d8219a215744a9ad5320d102.jpg",
     "sign": "总揽体育、独到见解！商务合作联系 V： 18818184418直播带货联系 V：632238459",
     "level": 6,
-    "archive_count": 6626,
-    "like_num": 19486318,
+    "archive_count": 6628,
+    "like_num": 19489218,
     "following": 224,
     "official_title": "2025百大UP主、2024直播年度人气奖UP主、直播高能主播",
-    "updated": "2026-12-28T06:14:35.917Z"
+    "updated": "2026-12-28T17:42:34.957Z"
   },
   "records": [
     {
@@ -866,9 +866,33 @@
     {
       "time": "2026-12-28T06:14:35.917Z",
       "fans": 1801639
+    },
+    {
+      "time": "2026-12-28T17:42:34.957Z",
+      "fans": 1801813
     }
   ],
   "videos": [
+    {
+      "aid": 117864891682709,
+      "bvid": "BV1w62wz2Efq",
+      "ctime": 1798476130,
+      "pubdate": 1798476130,
+      "duration": 487,
+      "pic": "http://i0.hdslb.com/bfs/archive/91156faefe57217297bbc2dad45e8bd24275994a.jpg",
+      "title": "【徐静雨】白银之城支线的隐喻，分寸拿捏恰到好处的童话故事！",
+      "recorded_at": "2026-12-28T17:42:34.957Z"
+    },
+    {
+      "aid": 117863197181640,
+      "bvid": "BV1Zk1ZzZESA",
+      "ctime": 1798450090,
+      "pubdate": 1798450521,
+      "duration": 287,
+      "pic": "http://i2.hdslb.com/bfs/archive/2498842b50a80f135dfa35760105d659c10ef33b.jpg",
+      "title": "【徐静雨】勇士险胜森林狼，库里23分扭伤后上演王者归来！",
+      "recorded_at": "2026-12-28T17:42:34.957Z"
+    },
     {
       "aid": 117859522971982,
       "bvid": "BV1J62nzbEYx",
