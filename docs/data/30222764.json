@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/8991695154e980e8986b35a78e44bf52c8173b06.jpg",
     "sign": "商务合作vx：LowenAt｜生活给我开了很多玩笑，但我都绷住了。",
     "level": 6,
-    "archive_count": 131,
-    "like_num": 30986764,
+    "archive_count": 132,
+    "like_num": 31023364,
     "following": 520,
     "official_title": "",
-    "updated": "2026-12-28T17:42:34.957Z"
+    "updated": "2026-12-29T17:56:20.294Z"
   },
   "records": [
     {
@@ -1626,9 +1626,23 @@
     {
       "time": "2026-12-29T09:27:54.366Z",
       "fans": 2160552
+    },
+    {
+      "time": "2026-12-29T17:56:20.294Z",
+      "fans": 2160540
     }
   ],
   "videos": [
+    {
+      "aid": 117864942018011,
+      "bvid": "BV1732wziE6h",
+      "ctime": 1798476708,
+      "pubdate": 1798538400,
+      "duration": 270,
+      "pic": "http://i0.hdslb.com/bfs/archive/a415898da8c2ac795c6904cceee0f1010725d089.jpg",
+      "title": "这根本不是去幼儿园的车！",
+      "recorded_at": "2026-12-29T17:56:20.294Z"
+    },
     {
       "aid": 117852157843252,
       "bvid": "BV1BKSEzREU2",

@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/c1733474892caa45952b2c09a89323157df7129a.jpg",
     "sign": "无限进步！｜商务合作请联系邮箱：bd@ysjf.com（邮件中麻烦备注公司、咨询内容）｜店铺名：影视飓风",
     "level": 6,
-    "archive_count": 965,
-    "like_num": 135841698,
+    "archive_count": 966,
+    "like_num": 135939722,
     "following": 688,
     "official_title": "2025百大UP主、2023年度最高人气奖UP主、课堂优质讲师",
-    "updated": "2026-12-28T17:42:34.957Z"
+    "updated": "2026-12-29T17:56:20.294Z"
   },
   "records": [
     {
@@ -1730,9 +1730,23 @@
     {
       "time": "2026-12-29T09:27:54.366Z",
       "fans": 19396980
+    },
+    {
+      "time": "2026-12-29T17:56:20.294Z",
+      "fans": 19399455
     }
   ],
   "videos": [
+    {
+      "aid": 117867458598824,
+      "bvid": "BV1DG2NzaECJ",
+      "ctime": 1798515167,
+      "pubdate": 1798534800,
+      "duration": 1353,
+      "pic": "http://i1.hdslb.com/bfs/archive/c2e2372ed053fd60524852f8d8f54a8a748c3826.jpg",
+      "title": "影视飓风2026相机颁奖！",
+      "recorded_at": "2026-12-29T17:56:20.294Z"
+    },
     {
       "aid": 117851906185801,
       "bvid": "BV148SEzuEBj",

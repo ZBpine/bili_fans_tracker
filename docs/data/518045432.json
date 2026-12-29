@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/4438aab07b6f3c360d4c46e9f345ec987e93a1b7.jpg",
     "sign": "你如果能飞那就太好了，我会把你打下来做成晚餐/商务:675519014（同VX,备注）",
     "level": 6,
-    "archive_count": 253,
-    "like_num": 1518277,
+    "archive_count": 254,
+    "like_num": 1519633,
     "following": 714,
     "official_title": "优质游戏鉴赏家",
-    "updated": "2026-12-29T01:48:48.209Z"
+    "updated": "2026-12-29T17:56:20.294Z"
   },
   "records": [
     {
@@ -1722,9 +1722,23 @@
     {
       "time": "2026-12-29T09:27:54.366Z",
       "fans": 151231
+    },
+    {
+      "time": "2026-12-29T17:56:20.294Z",
+      "fans": 151243
     }
   ],
   "videos": [
+    {
+      "aid": 117868633131247,
+      "bvid": "BV1Cm2KztEpZ",
+      "ctime": 1798533210,
+      "pubdate": 1798533210,
+      "duration": 789,
+      "pic": "http://i1.hdslb.com/bfs/archive/5dc9155b43816982c89d4fff6b3aea7023f0dd5a.jpg",
+      "title": "【IKGN】全网最炫的2026单机游戏大赏——坤GA2026",
+      "recorded_at": "2026-12-29T17:56:20.294Z"
+    },
     {
       "aid": 117844406698298,
       "bvid": "BV1d7SezaEzB",

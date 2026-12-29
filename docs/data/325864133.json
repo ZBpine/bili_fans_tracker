@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/d64642c27da984831f3511c828fc3858ca441709.jpg",
     "sign": "专治不明白，合作：dibingfa2020",
     "level": 6,
-    "archive_count": 99,
-    "like_num": 1196262,
+    "archive_count": 100,
+    "like_num": 1198839,
     "following": 178,
     "official_title": "bilibili 知名科普UP主",
-    "updated": "2026-12-28T17:42:34.957Z"
+    "updated": "2026-12-29T17:56:20.294Z"
   },
   "records": [
     {
@@ -1626,9 +1626,23 @@
     {
       "time": "2026-12-29T09:27:54.366Z",
       "fans": 485226
+    },
+    {
+      "time": "2026-12-29T17:56:20.294Z",
+      "fans": 485415
     }
   ],
   "videos": [
+    {
+      "aid": 117868045863066,
+      "bvid": "BV1or2TznE2J",
+      "ctime": 1798524194,
+      "pubdate": 1798524194,
+      "duration": 270,
+      "pic": "http://i1.hdslb.com/bfs/archive/59314a3d0fe5970ef06caf77618849c8f21ac93f.jpg",
+      "title": "【闪客】有了 AI 之后的一种全新学习方法，简单有趣有效",
+      "recorded_at": "2026-12-29T17:56:20.294Z"
+    },
     {
       "aid": 117859153939108,
       "bvid": "BV1wQ27zsEKt",
