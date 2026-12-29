@@ -1734,9 +1734,23 @@
     {
       "time": "2026-12-29T17:56:20.294Z",
       "fans": 1872044
+    },
+    {
+      "time": "2026-12-29T23:30:40.588Z",
+      "fans": 1872053
     }
   ],
   "videos": [
+    {
+      "aid": 117869673191621,
+      "bvid": "BV1Ep2MzpEKC",
+      "ctime": 1798548794,
+      "pubdate": 1798548793,
+      "duration": 350,
+      "pic": "http://i2.hdslb.com/bfs/archive/52df69b29d4602cc2cc5b90816b97894644a592d.jpg",
+      "title": "复联最后的“神秘文字”是啥？",
+      "recorded_at": "2026-12-29T23:30:40.588Z"
+    },
     {
       "aid": 117823418470599,
       "bvid": "BV1rxUfzgESb",
