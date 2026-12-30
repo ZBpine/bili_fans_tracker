@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/645f6e958a0b6bf8d34a1ae396302cf112dd1a3c.jpg",
     "sign": "分配公平 文化包容 社会平等 舆论开放，这就是社会主义",
     "level": 6,
-    "archive_count": 404,
-    "like_num": 23918536,
+    "archive_count": 405,
+    "like_num": 23922275,
     "following": 663,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-29T17:56:20.294Z"
+    "updated": "2026-12-30T14:18:41.619Z"
   },
   "records": [
     {
@@ -1638,9 +1638,23 @@
     {
       "time": "2026-12-30T06:10:56.178Z",
       "fans": 2146532
+    },
+    {
+      "time": "2026-12-30T14:18:41.619Z",
+      "fans": 2146446
     }
   ],
   "videos": [
+    {
+      "aid": 117875310335755,
+      "bvid": "BV1QJ2Cz3Edq",
+      "ctime": 1798637279,
+      "pubdate": 1798637279,
+      "duration": 1210,
+      "pic": "http://i2.hdslb.com/bfs/archive/d95e6a421587d6dd1a1b6b97e77714b3be51f326.jpg",
+      "title": "【改革开放史】1981：审判四人帮，剥削有道理",
+      "recorded_at": "2026-12-30T14:18:41.619Z"
+    },
     {
       "aid": 117772466067571,
       "bvid": "BV1U7yPzpEkw",
