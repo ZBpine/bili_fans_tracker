@@ -1746,9 +1746,23 @@
     {
       "time": "2026-12-30T14:18:41.619Z",
       "fans": 11622446
+    },
+    {
+      "time": "2026-12-30T21:17:43.108Z",
+      "fans": 11622579
     }
   ],
   "videos": [
+    {
+      "aid": 117875478110041,
+      "bvid": "BV1Yw22znEgh",
+      "ctime": 1798637491,
+      "pubdate": 1798637663,
+      "duration": 321,
+      "pic": "http://i2.hdslb.com/bfs/archive/c271ab310bf9109bce68c0ab23410d0c2e25fb3f.jpg",
+      "title": "在你首页上躺一会",
+      "recorded_at": "2026-12-30T21:17:43.108Z"
+    },
     {
       "aid": 117851721634135,
       "bvid": "BV1QiSLzqEJK",

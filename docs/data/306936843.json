@@ -894,9 +894,23 @@
     {
       "time": "2026-12-30T14:18:41.619Z",
       "fans": 1802222
+    },
+    {
+      "time": "2026-12-30T21:17:43.108Z",
+      "fans": 1802402
     }
   ],
   "videos": [
+    {
+      "aid": 117873112516471,
+      "bvid": "BV1WT26zXEbj",
+      "ctime": 1798601913,
+      "pubdate": 1798601912,
+      "duration": 349,
+      "pic": "http://i0.hdslb.com/bfs/archive/0cc17538a18f422b6dce380871436ff0e10f4721.jpg",
+      "title": "【徐静雨】勇士几乎0成本换来浓眉！再见了绿小弟！",
+      "recorded_at": "2026-12-30T21:17:43.108Z"
+    },
     {
       "aid": 117870780483613,
       "bvid": "BV1tP2gzVEa1",

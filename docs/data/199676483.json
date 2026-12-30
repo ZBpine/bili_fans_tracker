@@ -1642,9 +1642,23 @@
     {
       "time": "2026-12-30T14:18:41.619Z",
       "fans": 436989
+    },
+    {
+      "time": "2026-12-30T21:17:43.108Z",
+      "fans": 436967
     }
   ],
   "videos": [
+    {
+      "aid": 117845849742029,
+      "bvid": "BV1HrSTzAEHM",
+      "ctime": 1798190643,
+      "pubdate": 1798640951,
+      "duration": 340,
+      "pic": "http://i0.hdslb.com/bfs/archive/3ccb86ccfc3ebcabf8a2643cc6641ac2e26e1604.jpg",
+      "title": "社保、UBI与计划经济",
+      "recorded_at": "2026-12-30T21:17:43.108Z"
+    },
     {
       "aid": 117847409887091,
       "bvid": "BV1wfSMzzEZS",

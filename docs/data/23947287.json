@@ -1642,9 +1642,23 @@
     {
       "time": "2026-12-30T14:18:41.619Z",
       "fans": 11016603
+    },
+    {
+      "time": "2026-12-30T21:17:43.108Z",
+      "fans": 11016770
     }
   ],
   "videos": [
+    {
+      "aid": 117874169552185,
+      "bvid": "BV1dm2rz5E1w",
+      "ctime": 1798617437,
+      "pubdate": 1798621200,
+      "duration": 2309,
+      "pic": "http://i0.hdslb.com/bfs/archive/d7a50afd6daaf750992e8634972bb70ea706bd03.jpg",
+      "title": "创造巴基斯坦（下）  英属印度·1940",
+      "recorded_at": "2026-12-30T21:17:43.108Z"
+    },
     {
       "aid": 117846369639814,
       "bvid": "BV1bWSTzCE4k",
