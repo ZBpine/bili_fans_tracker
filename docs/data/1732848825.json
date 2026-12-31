@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/8cfab8f2f7b04768d878d7ffa7ba51c562248e02.jpg",
     "sign": "大家的赛博研究生同学！分享科研进展，偶尔吃科研圈的瓜。商务号：gengtx2022",
     "level": 6,
-    "archive_count": 217,
-    "like_num": 23262170,
+    "archive_count": 218,
+    "like_num": 23282630,
     "following": 58,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-30T06:10:56.178Z"
+    "updated": "2026-12-31T02:36:28.696Z"
   },
   "records": [
     {
@@ -1750,9 +1750,23 @@
     {
       "time": "2026-12-30T21:17:43.108Z",
       "fans": 2390097
+    },
+    {
+      "time": "2026-12-31T02:36:28.696Z",
+      "fans": 2390259
     }
   ],
   "videos": [
+    {
+      "aid": 117874807015441,
+      "bvid": "BV1s32yziE1C",
+      "ctime": 1798627233,
+      "pubdate": 1798627571,
+      "duration": 316,
+      "pic": "http://i2.hdslb.com/bfs/archive/166005784dfe60ee351d0557592fcbc6bd829c8d.jpg",
+      "title": "只改一个基因，鼠脑长出了人脑褶皱！人类在扮演造物主的道路上又进一步！",
+      "recorded_at": "2026-12-31T02:36:28.696Z"
+    },
     {
       "aid": 117824022447612,
       "bvid": "BV1J3Swz7ESA",
