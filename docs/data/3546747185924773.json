@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/474e1e522b07e1ec0c10468e96e9bcacfb8609f4.jpg",
     "sign": "AI有意思",
     "level": 6,
-    "archive_count": 93,
-    "like_num": 255613,
+    "archive_count": 94,
+    "like_num": 256795,
     "following": 24,
     "official_title": "",
-    "updated": "2026-12-30T14:18:41.619Z"
+    "updated": "2026-12-31T18:40:15.790Z"
   },
   "records": [
     {
@@ -1702,9 +1702,23 @@
     {
       "time": "2026-12-31T10:43:52.649Z",
       "fans": 52868
+    },
+    {
+      "time": "2026-12-31T18:40:15.790Z",
+      "fans": 52897
     }
   ],
   "videos": [
+    {
+      "aid": 117881081763124,
+      "bvid": "BV1Se24zoE6D",
+      "ctime": 1798722729,
+      "pubdate": 1798722728,
+      "duration": 1030,
+      "pic": "http://i1.hdslb.com/bfs/archive/7cd4f219cb5dc2229a8e81538845b56911692b79.jpg",
+      "title": "AI赛博牛马｜六个AI各自出方案，竞标同一份项目需求",
+      "recorded_at": "2026-12-31T18:40:15.790Z"
+    },
     {
       "aid": 117852308773419,
       "bvid": "BV1itS7zDERg",

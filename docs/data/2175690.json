@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/5779df7e2182bba5160fd813e4cba02b8e13e9d4.jpg",
     "sign": "「以电影的方式探索AIGC世界～」合作 vx : ciaociao23333（非本人）",
     "level": 6,
-    "archive_count": 241,
-    "like_num": 19431055,
+    "archive_count": 242,
+    "like_num": 19442885,
     "following": 1508,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-29T17:56:20.294Z"
+    "updated": "2026-12-31T18:40:15.790Z"
   },
   "records": [
     {
@@ -1654,9 +1654,23 @@
     {
       "time": "2026-12-31T10:43:52.649Z",
       "fans": 1222176
+    },
+    {
+      "time": "2026-12-31T18:40:15.790Z",
+      "fans": 1222564
     }
   ],
   "videos": [
+    {
+      "aid": 117880779707804,
+      "bvid": "BV1VM2tzeEni",
+      "ctime": 1798718433,
+      "pubdate": 1798718432,
+      "duration": 304,
+      "pic": "http://i0.hdslb.com/bfs/archive/93e76404645bad2c7bd77af77adfce9ddc3ffbc1.jpg",
+      "title": "🐧根本就没有这种魔人机！🐧",
+      "recorded_at": "2026-12-31T18:40:15.790Z"
+    },
     {
       "aid": 117836387261942,
       "bvid": "BV11PUXzcESH",

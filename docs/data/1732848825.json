@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/8cfab8f2f7b04768d878d7ffa7ba51c562248e02.jpg",
     "sign": "大家的赛博研究生同学！分享科研进展，偶尔吃科研圈的瓜。商务号：gengtx2022",
     "level": 6,
-    "archive_count": 218,
-    "like_num": 23282630,
+    "archive_count": 219,
+    "like_num": 23299464,
     "following": 58,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-31T02:36:28.696Z"
+    "updated": "2026-12-31T18:40:15.790Z"
   },
   "records": [
     {
@@ -1758,9 +1758,23 @@
     {
       "time": "2026-12-31T10:43:52.649Z",
       "fans": 2390731
+    },
+    {
+      "time": "2026-12-31T18:40:15.790Z",
+      "fans": 2391078
     }
   ],
   "videos": [
+    {
+      "aid": 117880360536053,
+      "bvid": "BV1fU2szqEkj",
+      "ctime": 1798712646,
+      "pubdate": 1798713523,
+      "duration": 438,
+      "pic": "http://i1.hdslb.com/bfs/archive/96c4ed78ee2788e0bfd81820870c295759800cf9.jpg",
+      "title": "腾讯AI制药！打游戏充的钱，开始治病救人！",
+      "recorded_at": "2026-12-31T18:40:15.790Z"
+    },
     {
       "aid": 117874807015441,
       "bvid": "BV1s32yziE1C",
