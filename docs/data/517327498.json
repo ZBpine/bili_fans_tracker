@@ -1650,9 +1650,23 @@
     {
       "time": "2026-12-31T02:36:28.696Z",
       "fans": 32199338
+    },
+    {
+      "time": "2026-12-31T10:43:52.649Z",
+      "fans": 32199256
     }
   ],
   "videos": [
+    {
+      "aid": 117880310011362,
+      "bvid": "BV1mv2szEEBU",
+      "ctime": 1798711657,
+      "pubdate": 1798711657,
+      "duration": 795,
+      "pic": "http://i2.hdslb.com/bfs/archive/a2e28caeedfa8a8faf15de972f49b7962ddcb0e3.jpg",
+      "title": "【罗翔】2026我的年度书单，分享几本有趣的书",
+      "recorded_at": "2026-12-31T10:43:52.649Z"
+    },
     {
       "aid": 117861922117171,
       "bvid": "BV1Ze2WzFEch",

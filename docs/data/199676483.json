@@ -1650,9 +1650,23 @@
     {
       "time": "2026-12-31T02:36:28.696Z",
       "fans": 436974
+    },
+    {
+      "time": "2026-12-31T10:43:52.649Z",
+      "fans": 436964
     }
   ],
   "videos": [
+    {
+      "aid": 117878766444264,
+      "bvid": "BV1c52QzmEeN",
+      "ctime": 1798687554,
+      "pubdate": 1798687554,
+      "duration": 283,
+      "pic": "http://i0.hdslb.com/bfs/archive/f283da536e2a8930a0325bd1d7987fd6fca0419c.jpg",
+      "title": "俄乌前线填线宝宝实况",
+      "recorded_at": "2026-12-31T10:43:52.649Z"
+    },
     {
       "aid": 117845849742029,
       "bvid": "BV1HrSTzAEHM",

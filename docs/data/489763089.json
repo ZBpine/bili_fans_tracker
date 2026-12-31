@@ -1650,9 +1650,23 @@
     {
       "time": "2026-12-31T02:36:28.696Z",
       "fans": 2726740
+    },
+    {
+      "time": "2026-12-31T10:43:52.649Z",
+      "fans": 2727054
     }
   ],
   "videos": [
+    {
+      "aid": 117879940845913,
+      "bvid": "BV15A2xzFEeF",
+      "ctime": 1798705605,
+      "pubdate": 1798705605,
+      "duration": 243,
+      "pic": "http://i2.hdslb.com/bfs/archive/a9de7650fd523022d4944d227a9e80257f1a4944.jpg",
+      "title": "震撼首发！世界上第一个三角形涟漪！！",
+      "recorded_at": "2026-12-31T10:43:52.649Z"
+    },
     {
       "aid": 117822965420506,
       "bvid": "BV1XsSFzfEWo",
