@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/1c56737dfc0deffffc31c78e0cefb0c3ecf7e000.jpg",
     "sign": "热河省蛮子，刘亦菲粉丝。商务合作微信：MQZ998888",
     "level": 6,
-    "archive_count": 1077,
-    "like_num": 43805834,
+    "archive_count": 1078,
+    "like_num": 43817076,
     "following": 180,
     "official_title": "bilibili 知名UP主",
-    "updated": "2027-01-01T08:10:22.077Z"
+    "updated": "2027-01-01T16:41:03.400Z"
   },
   "records": [
     {
@@ -5398,9 +5398,23 @@
     {
       "time": "2027-01-01T08:10:22.077Z",
       "fans": 2208039
+    },
+    {
+      "time": "2027-01-01T16:41:03.400Z",
+      "fans": 2208098
     }
   ],
   "videos": [
+    {
+      "aid": 117886651997364,
+      "bvid": "BV1J42vzYEnt",
+      "ctime": 1798808254,
+      "pubdate": 1798808254,
+      "duration": 1937,
+      "pic": "http://i0.hdslb.com/bfs/archive/b40213443842461c49e5acde09e9b9b64a8c2109.jpg",
+      "title": "【睡前消息1152】2026年终回顾 （三）",
+      "recorded_at": "2027-01-01T16:41:03.400Z"
+    },
     {
       "aid": 117881652123148,
       "bvid": "BV1QU2xztEUe",

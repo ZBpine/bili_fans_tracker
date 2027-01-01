@@ -5,10 +5,10 @@
     "sign": "人工智能博士，喜欢钻研和分享知识，日常思索和科普\n小号@漫谈人文，商务请联系manshishangwu，并说明来意",
     "level": 6,
     "archive_count": 161,
-    "like_num": 6785768,
+    "like_num": 6789960,
     "following": 318,
     "official_title": "bilibili 知名科普UP主",
-    "updated": "2026-12-31T02:36:28.696Z"
+    "updated": "2027-01-01T16:41:03.400Z"
   },
   "records": [
     {
@@ -1762,9 +1762,23 @@
     {
       "time": "2027-01-01T08:10:22.077Z",
       "fans": 1637751
+    },
+    {
+      "time": "2027-01-01T16:41:03.400Z",
+      "fans": 1638319
     }
   ],
   "videos": [
+    {
+      "aid": 117880360339451,
+      "bvid": "BV16U2szzEKr",
+      "ctime": 1798713102,
+      "pubdate": 1798713102,
+      "duration": 1797,
+      "pic": "http://i1.hdslb.com/bfs/archive/2375c3660dbbd07b27f2801089595cb0435af625.jpg",
+      "title": "【漫士】谣传背后的数学：理性如何造就集体盲从",
+      "recorded_at": "2027-01-01T16:41:03.400Z"
+    },
     {
       "aid": 117762852656607,
       "bvid": "BV1pGCHzdErG",
