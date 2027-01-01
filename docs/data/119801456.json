@@ -5,10 +5,10 @@
     "sign": "一直踏入河流",
     "level": 6,
     "archive_count": 494,
-    "like_num": 6247710,
+    "like_num": 6247735,
     "following": 4997,
     "official_title": "bilibili 知名UP主 、新星UP主",
-    "updated": "2026-12-30T14:18:41.619Z"
+    "updated": "2027-01-01T00:27:06.655Z"
   },
   "records": [
     {
@@ -486,9 +486,23 @@
     {
       "time": "2026-12-31T18:40:15.790Z",
       "fans": 1481896
+    },
+    {
+      "time": "2027-01-01T00:27:06.655Z",
+      "fans": 1481892
     }
   ],
   "videos": [
+    {
+      "aid": 117876149193079,
+      "bvid": "BV1Ss21z1EHg",
+      "ctime": 1798648036,
+      "pubdate": 1798648035,
+      "duration": 23676,
+      "pic": "http://i1.hdslb.com/bfs/archive/f72471d4cf59643a44b1e4a92b858a6952b6a89b.jpg",
+      "title": "【直播回放】用AI一周极限学习day5 2026年12月30日17点场",
+      "recorded_at": "2027-01-01T00:27:06.655Z"
+    },
     {
       "aid": 117870545600796,
       "bvid": "BV1YR2uzJEax",

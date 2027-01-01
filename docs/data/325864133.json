@@ -5,10 +5,10 @@
     "sign": "专治不明白，合作：dibingfa2020",
     "level": 6,
     "archive_count": 101,
-    "like_num": 1202266,
+    "like_num": 1202553,
     "following": 178,
     "official_title": "bilibili 知名科普UP主",
-    "updated": "2026-12-30T14:18:41.619Z"
+    "updated": "2027-01-01T00:27:06.655Z"
   },
   "records": [
     {
@@ -1658,9 +1658,23 @@
     {
       "time": "2026-12-31T18:40:15.790Z",
       "fans": 485933
+    },
+    {
+      "time": "2027-01-01T00:27:06.655Z",
+      "fans": 485983
     }
   ],
   "videos": [
+    {
+      "aid": 117881501123767,
+      "bvid": "BV1vn24ziEJh",
+      "ctime": 1798729447,
+      "pubdate": 1798729447,
+      "duration": 844,
+      "pic": "http://i0.hdslb.com/bfs/archive/c165f28648358210cce9a3390e1aeda297bfb687.jpg",
+      "title": "【闪客】2026 AI 热点总结！哪些是噱头，哪些被低估？",
+      "recorded_at": "2027-01-01T00:27:06.655Z"
+    },
     {
       "aid": 117868045863066,
       "bvid": "BV1or2TznE2J",
