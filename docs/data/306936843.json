@@ -922,9 +922,23 @@
     {
       "time": "2027-01-01T16:41:03.400Z",
       "fans": 1802960
+    },
+    {
+      "time": "2027-01-01T22:42:17.117Z",
+      "fans": 1802924
     }
   ],
   "videos": [
+    {
+      "aid": 117887809357349,
+      "bvid": "BV1dZ2izwEbh",
+      "ctime": 1798825352,
+      "pubdate": 1798825352,
+      "duration": 343,
+      "pic": "http://i2.hdslb.com/bfs/archive/e19b60d30d8ca2d67e2d8a231ada350e4ea687b0.jpg",
+      "title": "【徐静雨】2年后重玩燕云十六声，各方面素质太优秀了！",
+      "recorded_at": "2027-01-01T22:42:17.117Z"
+    },
     {
       "aid": 117879336862145,
       "bvid": "BV1bj2Dz4Etb",

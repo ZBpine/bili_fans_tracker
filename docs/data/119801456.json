@@ -498,9 +498,23 @@
     {
       "time": "2027-01-01T16:41:03.400Z",
       "fans": 1481878
+    },
+    {
+      "time": "2027-01-01T22:42:17.117Z",
+      "fans": 1481876
     }
   ],
   "videos": [
+    {
+      "aid": 117887725471493,
+      "bvid": "BV1QN2qz4EZK",
+      "ctime": 1798824670,
+      "pubdate": 1798824669,
+      "duration": 15128,
+      "pic": "http://i1.hdslb.com/bfs/archive/f72471d4cf59643a44b1e4a92b858a6952b6a89b.jpg",
+      "title": "【直播回放】用AI一周极限学习day6 2027年01月01日21点场",
+      "recorded_at": "2027-01-01T22:42:17.117Z"
+    },
     {
       "aid": 117876149193079,
       "bvid": "BV1Ss21z1EHg",

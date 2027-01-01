@@ -1774,9 +1774,23 @@
     {
       "time": "2027-01-01T16:41:03.400Z",
       "fans": 13096283
+    },
+    {
+      "time": "2027-01-01T22:42:17.117Z",
+      "fans": 13096458
     }
   ],
   "videos": [
+    {
+      "aid": 117885762541088,
+      "bvid": "BV1HA2ezwEe2",
+      "ctime": 1798794258,
+      "pubdate": 1798794258,
+      "duration": 711,
+      "pic": "http://i1.hdslb.com/bfs/archive/74bd738c64ad64580637522f70fd9020f4e3a9e8.jpg",
+      "title": "【何同学】这个App能让你戒手机",
+      "recorded_at": "2027-01-01T22:42:17.117Z"
+    },
     {
       "aid": 117592094150834,
       "bvid": "BV1AcWG6eE1V",
