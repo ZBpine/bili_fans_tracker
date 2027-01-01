@@ -4,11 +4,11 @@
     "face": "https://i1.hdslb.com/bfs/face/1c56737dfc0deffffc31c78e0cefb0c3ecf7e000.jpg",
     "sign": "热河省蛮子，刘亦菲粉丝。商务合作微信：MQZ998888",
     "level": 6,
-    "archive_count": 1076,
-    "like_num": 43797074,
+    "archive_count": 1077,
+    "like_num": 43805834,
     "following": 180,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-31T18:40:15.790Z"
+    "updated": "2027-01-01T08:10:22.077Z"
   },
   "records": [
     {
@@ -5394,9 +5394,23 @@
     {
       "time": "2027-01-01T00:27:06.655Z",
       "fans": 2207954
+    },
+    {
+      "time": "2027-01-01T08:10:22.077Z",
+      "fans": 2208039
     }
   ],
   "videos": [
+    {
+      "aid": 117881652123148,
+      "bvid": "BV1QU2xztEUe",
+      "ctime": 1798731753,
+      "pubdate": 1798763400,
+      "duration": 2048,
+      "pic": "http://i1.hdslb.com/bfs/archive/e5ca6ebf45b6e17eda3fa76034051944ca4925bb.jpg",
+      "title": "峰谷之间 记住中国（二）——2027新年特辑",
+      "recorded_at": "2027-01-01T08:10:22.077Z"
+    },
     {
       "aid": 117880360344072,
       "bvid": "BV1rU2szzEFJ",
