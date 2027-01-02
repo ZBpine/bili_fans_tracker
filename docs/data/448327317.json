@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/dcaba26dec56f62139faf35938f98bcb9f4f4328.jpg",
     "sign": "提高工农待遇刻不容缓。",
     "level": 6,
-    "archive_count": 39,
-    "like_num": 1314849,
+    "archive_count": 40,
+    "like_num": 1315583,
     "following": 80,
     "official_title": "bilibili 知名UP主",
-    "updated": "2026-12-31T18:40:15.790Z"
+    "updated": "2027-01-02T03:25:10.343Z"
   },
   "records": [
     {
@@ -1745,6 +1745,10 @@
     },
     {
       "time": "2027-01-01T22:42:17.117Z",
+      "fans": 254328
+    },
+    {
+      "time": "2027-01-02T03:25:10.343Z",
       "fans": 254328
     }
   ],

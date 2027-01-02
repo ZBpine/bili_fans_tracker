@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/c48ae21d7e98c746d8219a215744a9ad5320d102.jpg",
     "sign": "总揽体育、独到见解！商务合作联系 V： 18818184418直播带货联系 V：632238459",
     "level": 6,
-    "archive_count": 6631,
-    "like_num": 19511980,
+    "archive_count": 6633,
+    "like_num": 19514600,
     "following": 224,
     "official_title": "2025百大UP主、2024直播年度人气奖UP主、直播高能主播",
-    "updated": "2027-01-01T08:10:22.077Z"
+    "updated": "2027-01-02T03:25:10.343Z"
   },
   "records": [
     {
@@ -926,9 +926,23 @@
     {
       "time": "2027-01-01T22:42:17.117Z",
       "fans": 1802924
+    },
+    {
+      "time": "2027-01-02T03:25:10.343Z",
+      "fans": 1802894
     }
   ],
   "videos": [
+    {
+      "aid": 117886752398062,
+      "bvid": "BV1kW2vziEMf",
+      "ctime": 1798809326,
+      "pubdate": 1798858800,
+      "duration": 2539,
+      "pic": "http://i0.hdslb.com/bfs/archive/f55dc9e90207d7c565a5a817bd9029cee30c32f1.jpg",
+      "title": "「教练面对面：你说得都对」正片 | 徐静雨×叮当猫×叫我棉被×北空情报部",
+      "recorded_at": "2027-01-02T03:25:10.343Z"
+    },
     {
       "aid": 117887809357349,
       "bvid": "BV1dZ2izwEbh",

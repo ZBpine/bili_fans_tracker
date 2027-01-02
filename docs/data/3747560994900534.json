@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/fa1f9b2694463ce0be1c522b0124ae9588250c5e.jpg",
     "sign": "新人up 求关注qwq",
     "level": 6,
-    "archive_count": 30,
-    "like_num": 439598,
+    "archive_count": 31,
+    "like_num": 441588,
     "following": 19,
     "official_title": "",
-    "updated": "2026-12-31T18:40:15.790Z"
+    "updated": "2027-01-02T03:25:10.343Z"
   },
   "records": [
     {
@@ -598,9 +598,23 @@
     {
       "time": "2027-01-01T22:42:17.117Z",
       "fans": 102530
+    },
+    {
+      "time": "2027-01-02T03:25:10.343Z",
+      "fans": 102562
     }
   ],
   "videos": [
+    {
+      "aid": 117890057509235,
+      "bvid": "BV181mTzrEXz",
+      "ctime": 1798859944,
+      "pubdate": 1798859944,
+      "duration": 7901,
+      "pic": "http://i1.hdslb.com/bfs/archive/656adadd98889f272618b9dae9320c3c82f5dc71.jpg",
+      "title": "人类打了十年的23万人编程赛车榜，8个顶尖AI只给1小时能排第几？｜AI算法对抗大赛第16集",
+      "recorded_at": "2027-01-02T03:25:10.343Z"
+    },
     {
       "aid": 117846872949804,
       "bvid": "BV1EUSuzNEEA",
