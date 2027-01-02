@@ -4,11 +4,11 @@
     "face": "https://i0.hdslb.com/bfs/face/67224b5fa1961bc9cb9d54f6e5896ff7e614379c.jpg",
     "sign": "专注于被忽略的视角，被遗忘的历史。合作请联系wx：MejorHector",
     "level": 6,
-    "archive_count": 189,
-    "like_num": 4185308,
+    "archive_count": 190,
+    "like_num": 4193000,
     "following": 236,
     "official_title": "bilibili 知名UP主",
-    "updated": "2027-01-01T16:41:03.400Z"
+    "updated": "2027-01-02T18:17:48.719Z"
   },
   "records": [
     {
@@ -1786,9 +1786,23 @@
     {
       "time": "2027-01-02T11:24:15.731Z",
       "fans": 1012605
+    },
+    {
+      "time": "2027-01-02T18:17:48.719Z",
+      "fans": 1012638
     }
   ],
   "videos": [
+    {
+      "aid": 117890057506591,
+      "bvid": "BV1b1mTzrEhr",
+      "ctime": 1798860120,
+      "pubdate": 1798860119,
+      "duration": 1028,
+      "pic": "http://i2.hdslb.com/bfs/archive/145b9be4b4ea330b6d0dd470a85e2c5cdd09420e.jpg",
+      "title": "【伯爵】地域主义如何搅动中国历史？古代有哪些“地域黑”？一期视频讲清地域主义",
+      "recorded_at": "2027-01-02T18:17:48.719Z"
+    },
     {
       "aid": 117852006909015,
       "bvid": "BV1m4SEz3Ebq",

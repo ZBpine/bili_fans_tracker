@@ -4,11 +4,11 @@
     "face": "https://i2.hdslb.com/bfs/face/d64642c27da984831f3511c828fc3858ca441709.jpg",
     "sign": "专治不明白，合作：dibingfa2020",
     "level": 6,
-    "archive_count": 101,
-    "like_num": 1204997,
+    "archive_count": 102,
+    "like_num": 1207436,
     "following": 178,
     "official_title": "bilibili 知名科普UP主",
-    "updated": "2027-01-02T03:25:10.343Z"
+    "updated": "2027-01-02T18:17:48.719Z"
   },
   "records": [
     {
@@ -1682,9 +1682,23 @@
     {
       "time": "2027-01-02T11:24:15.731Z",
       "fans": 486393
+    },
+    {
+      "time": "2027-01-02T18:17:48.719Z",
+      "fans": 486518
     }
   ],
   "videos": [
+    {
+      "aid": 117890342718927,
+      "bvid": "BV1yVmTzYEWv",
+      "ctime": 1798864245,
+      "pubdate": 1798864245,
+      "duration": 395,
+      "pic": "http://i2.hdslb.com/bfs/archive/b601c133198d6cabdfefda689232df7d2106893c.jpg",
+      "title": "【闪客】Grok-5 模型报告增量拆解，预训练这个词也太蠢了！",
+      "recorded_at": "2027-01-02T18:17:48.719Z"
+    },
     {
       "aid": 117881501123767,
       "bvid": "BV1vn24ziEJh",
